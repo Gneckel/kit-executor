@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="google" content="notranslate">
+<title>Kit Executor · Comece aqui</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0D0D0F;--s1:#16161A;--s2:#1C1C21;--linha:rgba(255,255,255,.08);--t:#F5F3EE;--t2:#B9B4AA;--t3:#7E796F;--lj:#F07A1A;--ok:#3DDC84}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font-family:Montserrat,system-ui,sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;border-bottom:1px solid var(--linha);font-weight:800;letter-spacing:2px;font-size:13px}
+header span{color:var(--lj)}
+.k{font-size:12px;letter-spacing:3px;font-weight:700;color:var(--lj);text-transform:uppercase;margin:40px 0 10px}
+h1{font-size:clamp(30px,7vw,46px);line-height:1.06;letter-spacing:-1.2px;margin:0 0 14px;font-weight:800}
+h1 b,h2 b{color:var(--lj)}
+h2{font-size:24px;letter-spacing:-.5px;margin:0 0 10px;font-weight:800}
+p{margin:0 0 12px;color:var(--t2)}
+p strong{color:var(--t)}
+.passo{display:flex;gap:14px;margin:22px 0 10px;align-items:flex-start}
+.num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--lj);color:#111;font-weight:800;display:flex;align-items:center;justify-content:center}
+.passo h3{margin:4px 0 4px;font-size:18px}
+.prompt{position:relative;background:#0A0A0B;border:1px solid rgba(240,122,26,.45);border-radius:16px;padding:20px 18px 74px;margin:10px 0 6px;box-shadow:0 0 0 6px rgba(240,122,26,.06)}
+.prompt pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:"JetBrains Mono",Menlo,monospace;font-size:14px;line-height:1.6;color:#EDE8DE}
+.copiar{position:absolute;left:16px;right:16px;bottom:14px;background:var(--lj);color:#111;border:0;border-radius:12px;padding:14px;font:800 16px Montserrat,sans-serif;cursor:pointer}
+.copiar.ok{background:var(--ok)}
+.card{background:var(--s1);border:1px solid var(--linha);border-radius:16px;padding:18px 18px 8px;margin:14px 0}
+.dica{border-left:3px solid var(--lj);padding:2px 0 2px 14px;margin:16px 0;color:var(--t2);font-size:15px}
+details{background:var(--s1);border:1px solid var(--linha);border-radius:14px;margin:10px 0;padding:0 16px}
+summary{cursor:pointer;font-weight:700;padding:15px 24px 15px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:12px;color:var(--lj);font-size:22px}
+details[open] summary:after{content:"–"}
+details>div{padding:0 0 14px}
+ol{margin:6px 0 10px;padding-left:20px;color:var(--t2)}
+ol li{margin-bottom:6px}
+a.bt{display:inline-block;background:var(--s2);border:1px solid var(--linha);color:var(--t);text-decoration:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:14.5px;margin:6px 0}
+code{font-family:"JetBrains Mono",Menlo,monospace;font-size:13px;background:var(--s2);padding:2px 6px;border-radius:5px;color:#EDE8DE}
+.grade{display:grid;gap:8px;margin-top:10px}
+.grade div{background:var(--s1);border:1px solid var(--linha);border-radius:12px;padding:11px 14px;font-size:14.5px;color:var(--t2)}
+.grade b{color:var(--t)}
+footer{padding:40px 0 60px;color:var(--t3);font-size:13px;text-align:center}
+@media(min-width:700px){.grade{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="w">KIT <span>EXECUTOR</span> · COMECE AQUI</div></header>
+<main class="w">
+
+<div class="k">Bem-vindo(a)</div>
+<h1>Um copia e cola.<br>O Claude instala <b>tudo</b> e se adapta a você.</h1>
+<p>São 2 passos. Em uns 5 minutos as 19 skills estão instaladas e o Claude já sabe quem você é, o que você faz e como você fala.</p>
+
+<div class="passo"><div class="num">1</div><div><h3>Abre o Claude Code</h3><p>No app do Claude pro computador, clica na aba <strong>Code</strong> (precisa do plano pago do Claude; o Pro serve). Não tem o app? <a class="bt" href="https://claude.com/download" target="_blank" rel="noopener">Baixar o Claude</a></p></div></div>
+
+<div class="passo"><div class="num">2</div><div><h3>Copia e cola isso lá</h3><p>Toca no botão laranja, cola no Claude Code e aperta Enter. Ele baixa, instala e começa a conversar com você.</p></div></div>
+
+<div class="prompt"><pre id="p1">Instala o Kit Executor pra mim. Baixe https://gneckel.github.io/kit-executor/acesso-d59576a1c3/kit-executor.zip, descompacte numa pasta temporária e copie todas as pastas de dentro de "skills" para a minha pasta de skills (Mac: ~/.claude/skills/ · Windows: %USERPROFILE%\.claude\skills\). Se já existir uma skill com o mesmo nome que não seja do kit, me pergunte antes de substituir. Depois leia o arquivo executor/SKILL.md que você instalou e siga as partes 1 a 4 comigo agora, em português simples e uma pergunta por vez.</pre><button class="copiar" data-alvo="p1">Copiar o pedido</button></div>
+<p class="dica">O Claude vai pedir licença pra baixar e copiar os arquivos. Pode autorizar: é só isso que ele faz. Depois ele te faz umas perguntas (seu nome, o que você faz, seu público, seu jeito de falar) e deixa as 19 skills com a sua cara.</p>
+
+<div class="k">Pronto, e agora?</div>
+<h2>Fala normal com ele.</h2>
+<p>Não precisa decorar nome de skill. Pede do seu jeito e a skill certa entra sozinha. Alguns pedidos pra testar:</p>
+<div class="grade">
+  <div><b>"Edita o vídeo que tá na pasta Brutos"</b><br>editor de vídeo automático</div>
+  <div><b>"Faz um vídeo animado de 20 s sobre…"</b><br>vídeo animado sem gravar</div>
+  <div><b>"Roteiro de Reels sobre…"</b><br>roteiro viral</div>
+  <div><b>"Cria a oferta do meu produto"</b><br>oferta irresistível</div>
+  <div><b>"Faz minha página de vendas"</b><br>página de vendas</div>
+  <div><b>"Cria um site pra minha empresa"</b><br>site vibe code</div>
+  <div><b>"Deixa meu sistema com cara premium"</b><br>cara premium</div>
+  <div><b>"Meu limite acaba rápido"</b><br>economia de token</div>
+  <div><b>"O que o kit faz?"</b><br>mostra tudo, já pensando no seu negócio</div>
+  <div><b>"Atualiza meu perfil"</b><br>mudou de nicho? ele reaprende</div>
+</div>
+
+<div class="k">Não deu certo?</div>
+<h2>Tenta nesta ordem</h2>
+
+<details><summary>1. Ele disse que não consegue baixar</summary><div>
+<p>Baixa você mesmo e manda o caminho pra ele:</p>
+<a class="bt" href="kit-executor.zip">Baixar o kit (Claude Code)</a>
+<p>Depois cola no Claude Code:</p>
+<div class="prompt"><pre id="p2">Instala o Kit Executor que está em ~/Downloads/kit-executor.zip: descompacte e copie as pastas de dentro de "skills" para a minha pasta de skills (Mac: ~/.claude/skills/ · Windows: %USERPROFILE%\.claude\skills\). Depois leia executor/SKILL.md e siga as partes 1 a 4 comigo, uma pergunta por vez.</pre><button class="copiar" data-alvo="p2">Copiar o pedido</button></div>
+</div></details>
+
+<details><summary>2. Instalou, mas as skills não aparecem</summary><div>
+<ol><li>Fecha a conversa e abre uma <strong>conversa nova</strong> no Claude Code.</li><li>Digita: <code>o que o kit faz?</code></li><li>Se ainda assim não reconhecer, digita <code>/skills</code> e confere se aparece "executor" na lista. Não apareceu? Volta pro passo 1 desta lista.</li></ol>
+</div></details>
+
+<details><summary>3. Não uso o Claude Code (só o Claude no site ou no app)</summary><div>
+<p>Funciona também, com um arquivo só (as skills de editar vídeo e de vídeo animado precisam do Claude Code; as outras 17 funcionam aqui).</p>
+<a class="bt" href="kit-executor-claude.zip">Baixar o kit (Claude site e app)</a>
+<ol>
+<li>No Claude, abre <strong>Configurações → Capacidades</strong> e liga a opção de <strong>criar e editar arquivos</strong> (execução de código).</li>
+<li>Vai em <strong>Personalizar → Skills</strong>, clica no <strong>+</strong> e em <strong>Enviar skill</strong> (Upload a skill). Escolhe o arquivo que você baixou, sem descompactar.</li>
+<li>Abre uma conversa nova e cola:</li>
+</ol>
+<div class="prompt"><pre id="p3">Usa a skill kit-executor e faz a minha boas-vindas: me pergunta uma coisa por vez e no fim me entrega o meu perfil pra eu colar nas preferências.</pre><button class="copiar" data-alvo="p3">Copiar o pedido</button></div>
+<p class="dica">O nome dos menus muda um pouco entre versões. Se não achar, procura por "Skills" nas configurações. Segundo a central de ajuda do Claude, skills funcionam nos planos dele, inclusive no grátis, com a opção de arquivos ligada.</p>
+</div></details>
+
+<details><summary>4. Uso o ChatGPT ou o Gemini</summary><div>
+<a class="bt" href="kit-executor-chatgpt.zip">Baixar o kit (ChatGPT e Gemini)</a>
+<ol>
+<li>Descompacta o arquivo.</li>
+<li><strong>ChatGPT:</strong> cria um <strong>Projeto</strong> → em "Arquivos", sobe todos os arquivos da pasta <code>guias</code> → em "Instruções", cola o texto do arquivo <code>COLE-NAS-INSTRUCOES.txt</code>.</li>
+<li><strong>Gemini:</strong> cria um <strong>Gem</strong> → cola o mesmo texto nas instruções e adiciona os arquivos da pasta <code>guias</code> como conhecimento.</li>
+<li>Abre uma conversa no Projeto/Gem e digita: <code>faz a minha boas-vindas</code>.</li>
+</ol>
+<p class="dica">No ChatGPT e no Gemini as skills funcionam como guias: texto, roteiro, oferta, página, anúncio e sistema funcionam bem. Edição de vídeo no computador é só no Claude Code.</p>
+</div></details>
+
+<details><summary>5. Nada disso resolveu</summary><div>
+<p>Me chama no direct do Instagram <strong>@gabriel_neckell</strong> com um print da tela e a mensagem de erro. Compra feita pela Kiwify tem 7 dias de garantia.</p>
+</div></details>
+
+</main>
+<footer>Kit Executor · Gabriel Neckel · @gabriel_neckell<br>Esta página é só pra quem comprou. Não compartilhe o link.</footer>
+<script>
+document.querySelectorAll('.copiar').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=document.getElementById(b.dataset.alvo).innerText;
+    var ok=function(){b.textContent='Copiado! Agora cola no Claude';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar o pedido';b.classList.remove('ok')},3000)};
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){fb(t);ok()})}else{fb(t);ok()}
+  });
+});
+function fb(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+</script>
+</body>
+</html>
