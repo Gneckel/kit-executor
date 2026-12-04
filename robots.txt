@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /kit-executor/acesso-d59576a1c3/
+Disallow: /acesso-d59576a1c3/
