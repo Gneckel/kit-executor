@@ -111,6 +111,12 @@ p{margin:0 0 14px}
 .sk.top{border-color:rgba(240,122,26,.38);box-shadow:0 0 0 1px rgba(240,122,26,.1),0 20px 50px rgba(240,122,26,.08)}
 .sk .tag{position:absolute;top:16px;right:16px;font-size:10.5px;font-weight:900;letter-spacing:1.5px;color:#140A02;background:var(--lj);padding:4px 8px;border-radius:7px}
 .sk .req{display:inline-block;margin-top:10px;font-size:11.5px;color:var(--t3);font-weight:700}
+.resto{display:grid;gap:0;border:1px solid var(--linha);border-radius:18px;overflow:hidden;background:var(--s1)}
+.resto div{display:flex;flex-direction:column;padding:12px 16px;border-bottom:1px solid var(--linha)}
+.resto div:last-child{border-bottom:0}
+.resto b{font-size:15.5px}
+.resto span{font-size:13.5px;color:var(--t3);line-height:1.4}
+@media(min-width:760px){.resto{grid-template-columns:1fr 1fr}.resto div:nth-last-child(2){border-bottom:0}}
 /* adapta */
 .perfil{background:#fff;border:1px solid #E3DED3;border-radius:18px;padding:20px;font-family:"JetBrains Mono",monospace;font-size:13px;line-height:1.75;color:#2b2925;margin-top:24px;box-shadow:0 24px 50px rgba(0,0,0,.08)}
 .perfil b{color:#C25E0C;font-weight:500}
@@ -205,7 +211,7 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
 </head>
 <body>
 
-<div class="barra"><div class="w"><span>KIT <em>EXECUTOR</em></span><a href="#equipe">Ver as skills</a></div></div>
+<div class="barra"><div class="w"><span>KIT <em>EXECUTOR</em></span><a class="comprar" href="#preco">Comprar · R$ 39,90</a></div></div>
 
 <section class="hero">
   <div class="w hero-g">
@@ -215,7 +221,7 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
       <p class="sub">Editor de vídeo, roteirista, copywriter, designer, dev de site, gestor de anúncio. O Claude instala as 19 skills sozinho, te faz umas perguntas e passa a trabalhar do <b style="color:var(--t)">seu</b> jeito, no <b style="color:var(--t)">seu</b> negócio.</p>
       <div class="acoes">
         <a class="cta" href="#equipe">Quero ver minha equipe ↓</a>
-        <p class="mini">Funciona no <b>Claude Code</b>, no <b>Claude</b> do navegador e até no <b>ChatGPT</b></p>
+        <p class="mini"><b>R$ 39,90</b> · pagamento único · <b>7 dias de garantia</b><br>Funciona no Claude Code, no Claude do navegador e até no ChatGPT</p>
       </div>
       <div class="selos"><span>Claude Code</span><span>Claude site e app</span><span>ChatGPT e Gemini</span><span>Sem programar</span></div>
     </div>
@@ -247,75 +253,6 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div>
-<span>Editor de vídeo automático</span><span>Vídeo animado sem gravar</span><span>Roteiro viral</span><span>Oferta irresistível</span><span>Página de vendas</span><span>Anúncio que vende</span><span>Site vibe code</span><span>Cara premium</span><span>Vendedor no WhatsApp</span><span>Espião de referência</span><span>Carrossel que salva</span><span>Cérebro do projeto</span><span>Economia de token</span><span>Texto humano</span><span>Fábrica de skills</span>
-<span>Editor de vídeo automático</span><span>Vídeo animado sem gravar</span><span>Roteiro viral</span><span>Oferta irresistível</span><span>Página de vendas</span><span>Anúncio que vende</span><span>Site vibe code</span><span>Cara premium</span><span>Vendedor no WhatsApp</span><span>Espião de referência</span><span>Carrossel que salva</span><span>Cérebro do projeto</span><span>Economia de token</span><span>Texto humano</span><span>Fábrica de skills</span>
-</div></div>
-
-<section id="equipe" style="padding-top:64px">
-  <div class="w">
-    <div class="k">Sua equipe</div>
-    <h2>19 especialistas. <em>Trabalhando do seu jeito.</em></h2>
-    <p class="sub">Não precisa chamar pelo nome: você pede normal e o especialista certo entra.</p>
-
-    <div class="dep"><h3>Conteúdo e vídeo</h3><div class="grade">
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O editor</div><h4>Editor de vídeo automático</h4><p>Você joga o vídeo bruto na pasta. Sai cortado, com zoom, legenda palavra por palavra na cor da sua marca e música baixinha. Ainda aprende o estilo de vídeos que você gosta.</p><div class="fala">Você: <b>"edita o vídeo da pasta Brutos"</b></div><span class="req">Precisa do Claude Code</span></div>
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O animador</div><h4>Vídeo animado sem gravar</h4><p>Descreve o vídeo e recebe o MP4: texto animado, números, telas, câmera em movimento. Sem aparecer, sem pagar plataforma de vídeo.</p><div class="fala">Você: <b>"vídeo animado de 20 s sobre…"</b></div><span class="req">Precisa do Claude Code</span></div>
-      <div class="sk rev"><div class="papel">O roteirista</div><h4>Roteiro viral</h4><p>A estrutura dos meus Reels que bombaram: dor, prova, 3 passos, a virada e o "Comenta PALAVRA". Com nota, 3 ganchos e o que mostrar na tela.</p><div class="fala">Você: <b>"roteiro de 45 s sobre…"</b></div></div>
-      <div class="sk rev"><div class="papel">O estrategista do direct</div><h4>Comenta e recebe</h4><p>Monta o material que vai no direct depois do comentário e a automação do ManyChat, pra cada comentário virar seguidor.</p><div class="fala">Você: <b>"monta o material da palavra…"</b></div></div>
-      <div class="sk rev"><div class="papel">O designer</div><h4>Carrossel que salva</h4><p>Texto lâmina por lâmina e as imagens prontas em 1080x1350, com a sua cor e a legenda do post.</p><div class="fala">Você: <b>"carrossel de 7 lâminas sobre…"</b></div></div>
-      <div class="sk rev"><div class="papel">O espião</div><h4>Espião de referência</h4><p>Analisa os perfis que bombam no seu nicho e te devolve o padrão (ganchos, temas, formato) e 10 ideias adaptadas a você. Sem copiar ninguém.</p><div class="fala">Você: <b>"analisa o perfil @…"</b></div></div>
-    </div></div>
-
-    <div class="dep"><h3>Vender</h3><div class="grade">
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O estrategista</div><h4>Oferta irresistível</h4><p>Pega seu produto ou serviço e monta a oferta inteira: promessa, nome, bônus que matam objeção, preço, garantia e resposta pra cada "vou pensar".</p><div class="fala">Você: <b>"cria a oferta do meu produto"</b></div></div>
-      <div class="sk rev"><div class="papel">O copywriter</div><h4>Página de vendas</h4><p>Escreve, monta e coloca no ar a página que vende, bonita no celular, com o botão do seu checkout.</p><div class="fala">Você: <b>"faz minha página de vendas"</b></div></div>
-      <div class="sk rev"><div class="papel">O gestor de tráfego</div><h4>Anúncio que vende</h4><p>10 ganchos, 3 conceitos de criativo, roteiro, texto, checagem pra não ser reprovado na Meta e como ler os números.</p><div class="fala">Você: <b>"cria meus anúncios"</b></div></div>
-      <div class="sk rev"><div class="papel">O vendedor</div><h4>Vendedor no WhatsApp</h4><p>Cola a mensagem do cliente e recebe 3 respostas no seu tom. Inclui "tá caro", cliente que sumiu e reclamação.</p><div class="fala">Você: <b>"como respondo esse cliente?"</b></div></div>
-    </div></div>
-
-    <div class="dep"><h3>Construir</h3><div class="grade">
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O dev</div><h4>Site vibe code</h4><p>Site da sua empresa, portfólio ou cardápio feito só conversando, conferido no celular e colocado no ar de graça.</p><div class="fala">Você: <b>"cria um site pra minha empresa"</b></div></div>
-      <div class="sk rev"><div class="papel">O arquiteto</div><h4>Sistema sem código</h4><p>Sua ideia vira planta do sistema e prompts por etapa, cada um com o jeito de testar. Foi assim que eu fiz os meus.</p><div class="fala">Você: <b>"quero um sistema pra…"</b></div></div>
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O designer de produto</div><h4>Cara premium</h4><p>Tira a cara de "feito por IA" do seu sistema, app ou site: dá nota, mostra a tela de amostra e deixa com cara de produto caro, sem quebrar nada.</p><div class="fala">Você: <b>"deixa meu sistema premium"</b></div></div>
-    </div></div>
-
-    <div class="dep"><h3>Turbinar o Claude</h3><div class="grade">
-      <div class="sk rev"><div class="papel">A memória</div><h4>Cérebro do projeto</h4><p>O Claude passa a lembrar onde parou, o que você decidiu e o que falta. Conversa nova continua de onde a outra parou.</p><div class="fala">Você: <b>"onde a gente parou?"</b></div></div>
-      <div class="sk rev"><div class="papel">O economista</div><h4>Economia de token</h4><p>Descobre o que está comendo seu limite e corta o gasto sem perder qualidade.</p><div class="fala">Você: <b>"meu limite acaba rápido"</b></div></div>
-      <div class="sk rev"><div class="papel">O revisor</div><h4>Texto humano</h4><p>Qualquer texto sem cara de IA: sem travessão a cada frase, sem "não é X, é Y", sem palavra inflada. E sem inventar nada.</p><div class="fala">Você: <b>"tira a cara de IA disso"</b></div></div>
-      <div class="sk rev"><div class="papel">O segurança</div><h4>Caçador de skills</h4><p>Acha a skill certa e lê o arquivo antes de instalar: selo verde, amarelo ou vermelho. Nada de instalar coisa perigosa.</p><div class="fala">Você: <b>"essa skill é segura?"</b></div></div>
-      <div class="sk rev"><div class="papel">A fábrica</div><h4>Fábrica de skills</h4><p>Te entrevista e cria uma skill nova com o seu jeito de trabalhar. Sua equipe cresce quando você quiser.</p><div class="fala">Você: <b>"quero uma skill minha pra…"</b></div></div>
-      <div class="sk rev"><div class="papel">O gerente</div><h4>Executor</h4><p>Instala tudo, te entrevista, guarda seu perfil e diz o que fazer primeiro pro seu objetivo. Mudou de nicho? Ele reaprende.</p><div class="fala">Você: <b>"o que o kit faz?"</b></div></div>
-    </div></div>
-
-    <div style="max-width:460px;margin:40px auto 0"><a class="cta" href="#preco">Quero minhas skills</a></div>
-  </div>
-</section>
-
-<section class="claro">
-  <div class="w eu">
-    <img src="gabriel.jpg" alt="Gabriel Neckel" width="1080" height="1919" loading="lazy">
-    <div>
-      <div class="k">Quem fez</div>
-      <h2>Gabriel <em>Neckel</em></h2>
-      <p><b>Empresário, mentor e estrategista de IA.</b> Há mais de 2 anos eu desenvolvo sistemas e aplicativos com vibe code, só conversando com a inteligência artificial.</p>
-      <ul class="provas">
-        <li>Estou no mercado digital há mais de 4 anos.</li>
-        <li>Meus sistemas rodam numa empresa com mais de 350 colaboradores.</li>
-        <li>Trabalhos que levavam 5 horas pra resolver passaram a levar 30 minutos, com menos erro.</li>
-        <li>Meus Reels são feitos com IA, do roteiro à edição. É daí que saíram essas skills.</li>
-      </ul>
-      <div style="margin-top:26px;background:#0B0B0D;color:#F5F3EE;border-radius:20px;padding:26px 22px;border:1px solid rgba(240,122,26,.45);box-shadow:0 24px 50px rgba(0,0,0,.18),0 0 0 6px rgba(240,122,26,.08)">
-        <div style="font-size:12px;letter-spacing:3px;font-weight:800;color:#F07A1A;margin-bottom:10px">MEU NOME TÁ AQUI</div>
-        <div style="font-size:clamp(24px,5.6vw,34px);line-height:1.12;font-weight:900;letter-spacing:-.8px;text-wrap:balance">Meu nome tá nesse kit. Se fosse pra entregar coisa ruim, <span style="color:#F07A1A">você nem estaria vendo esse produto.</span></div>
-        <p style="color:#BDB8AE;margin:14px 0 0;font-size:15.5px">Cada skill aqui passou pelo meu crivo antes de entrar. É o mesmo padrão que eu uso no meu trabalho todo dia.</p>
-        <div style="margin-top:16px;font-weight:800;font-size:15px;color:#F5F3EE">Gabriel Neckel <span style="color:#7F7A71;font-weight:600">· @gabriel_neckell</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="escuro-dor">
   <div class="w estreito">
     <div class="k">Se você usa IA pra trabalhar</div>
@@ -342,6 +279,49 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
   </div>
 </section>
 
+<div class="ticker" aria-hidden="true"><div>
+<span>Editor de vídeo automático</span><span>Vídeo animado sem gravar</span><span>Roteiro viral</span><span>Comenta e recebe</span><span>Oferta irresistível</span><span>Página de vendas</span><span>Anúncio que vende</span><span>Site vibe code</span><span>Sistema sem código</span><span>Cara premium</span><span>Vendedor no WhatsApp</span><span>Espião de referência</span><span>Carrossel que salva</span><span>Cérebro do projeto</span><span>Economia de token</span><span>Texto humano</span><span>Caçador de skills</span><span>Fábrica de skills</span><span>Executor</span>
+<span>Editor de vídeo automático</span><span>Vídeo animado sem gravar</span><span>Roteiro viral</span><span>Comenta e recebe</span><span>Oferta irresistível</span><span>Página de vendas</span><span>Anúncio que vende</span><span>Site vibe code</span><span>Sistema sem código</span><span>Cara premium</span><span>Vendedor no WhatsApp</span><span>Espião de referência</span><span>Carrossel que salva</span><span>Cérebro do projeto</span><span>Economia de token</span><span>Texto humano</span><span>Caçador de skills</span><span>Fábrica de skills</span><span>Executor</span>
+</div></div>
+
+<section id="equipe" style="padding-top:64px">
+  <div class="w">
+    <div class="k">Sua equipe</div>
+    <h2>19 especialistas. <em>Trabalhando do seu jeito.</em></h2>
+    <p class="sub">Não precisa chamar pelo nome: você pede normal e o especialista certo entra.</p>
+
+    <div class="dep"><h3>As 6 que mais trabalham</h3><div class="grade">
+      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O editor</div><h4>Editor de vídeo automático</h4><p>Você joga o vídeo bruto na pasta. Sai cortado, com zoom, legenda palavra por palavra na cor da sua marca e música baixinha.</p><div class="fala">Você: <b>"edita o vídeo da pasta Brutos"</b></div><span class="req">Precisa do Claude Code</span></div>
+      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O animador</div><h4>Vídeo animado sem gravar</h4><p>Descreve o vídeo e recebe o MP4: texto animado, números, telas, câmera em movimento. Sem aparecer, sem pagar plataforma de vídeo.</p><div class="fala">Você: <b>"vídeo animado de 20 s sobre…"</b></div><span class="req">Precisa do Claude Code</span></div>
+      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O roteirista</div><h4>Roteiro viral</h4><p>A estrutura dos meus Reels: dor, prova, 3 passos, a virada e o "Comenta PALAVRA". Com nota, 3 ganchos e o que mostrar na tela.</p><div class="fala">Você: <b>"roteiro de 45 s sobre…"</b></div></div>
+      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O estrategista</div><h4>Oferta irresistível</h4><p>Monta a oferta inteira do seu produto ou serviço: promessa, nome, bônus, preço, garantia e resposta pra cada "vou pensar".</p><div class="fala">Você: <b>"cria a oferta do meu produto"</b></div></div>
+      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O dev</div><h4>Site vibe code</h4><p>Site da sua empresa, portfólio ou cardápio feito só conversando, conferido no celular e colocado no ar de graça.</p><div class="fala">Você: <b>"cria um site pra minha empresa"</b></div></div>
+      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O designer de produto</div><h4>Cara premium</h4><p>Tira a cara de "feito por IA" do seu sistema, app ou site e deixa com cara de produto caro, sem quebrar nada.</p><div class="fala">Você: <b>"deixa meu sistema premium"</b></div></div>
+    </div></div>
+
+    <div class="dep"><h3>E mais 13 no time</h3><div class="resto rev">
+      <div><b>Comenta e recebe</b><span>material do direct + automação do ManyChat</span></div>
+      <div><b>Carrossel que salva</b><span>texto e imagens prontas em 1080x1350</span></div>
+      <div><b>Espião de referência</b><span>o padrão dos perfis que bombam + 10 ideias</span></div>
+      <div><b>Página de vendas</b><span>escreve, monta e põe no ar com seu checkout</span></div>
+      <div><b>Anúncio que vende</b><span>ganchos, criativos e texto que passa na Meta</span></div>
+      <div><b>Vendedor no WhatsApp</b><span>3 respostas no seu tom, até pro "tá caro"</span></div>
+      <div><b>Sistema sem código</b><span>sua ideia vira planta e prompts por etapa</span></div>
+      <div><b>Cérebro do projeto</b><span>o Claude lembra onde parou</span></div>
+      <div><b>Economia de token</b><span>seu limite para de acabar rápido</span></div>
+      <div><b>Texto humano</b><span>qualquer texto sem cara de IA</span></div>
+      <div><b>Caçador de skills</b><span>confere se uma skill é segura antes de instalar</span></div>
+      <div><b>Fábrica de skills</b><span>cria uma skill nova com o seu jeito</span></div>
+      <div><b>Executor</b><span>o gerente: instala, te entrevista e diz por onde começar</span></div>
+    </div></div>
+
+    <div style="max-width:460px;margin:40px auto 0"><a class="cta comprar" href="#preco">Quero minhas skills · R$ 39,90</a></div>
+  </div>
+</section>
+
+
+
+
 
 
 <section class="claro">
@@ -365,24 +345,9 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
   </div>
 </section>
 
-<section>
-  <div class="w estreito">
-    <div class="k">Faz a conta</div>
-    <h2>Quanto custaria <em>montar essa equipe</em>?</h2>
-    <div class="valor">
-      <div><span>Editor de vídeo pros seus Reels</span><span>todo mês</span></div>
-      <div><span>Motion designer pros vídeos animados</span><span>por vídeo</span></div>
-      <div><span>Copywriter pra oferta e página</span><span>por projeto</span></div>
-      <div><span>Programador pro site e pro sistema</span><span>por projeto</span></div>
-      <div><span>Gestor de tráfego pros anúncios</span><span>todo mês</span></div>
-      <div><span>Designer pro carrossel e pra deixar tudo premium</span><span>por peça</span></div>
-      <div class="total"><span>O Kit Executor, uma vez só</span><span>R$ 39,90</span></div>
-    </div>
-    <p style="color:var(--t3);font-size:14px;margin-top:14px">Não é a mesma coisa que um profissional dedicado, e ninguém aqui está dizendo isso. É o Claude fazendo esse trabalho do seu jeito, na hora que você precisa, por menos do que um lanche.</p>
-  </div>
-</section>
 
-<section style="padding-top:0">
+
+<section>
   <div class="w estreito">
     <div class="k">E ainda vem junto</div>
     <h2>Os <em>bônus</em></h2>
@@ -395,6 +360,29 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
   </div>
 </section>
 
+
+<section class="claro">
+  <div class="w eu">
+    <img src="gabriel.jpg" alt="Gabriel Neckel" width="1080" height="1919" loading="lazy">
+    <div>
+      <div class="k">Quem fez</div>
+      <h2>Gabriel <em>Neckel</em></h2>
+      <p><b>Empresário, mentor e estrategista de IA.</b> Há mais de 2 anos eu desenvolvo sistemas e aplicativos com vibe code, só conversando com a inteligência artificial.</p>
+      <ul class="provas">
+        <li>Estou no mercado digital há mais de 4 anos.</li>
+        <li>Meus sistemas rodam numa empresa com mais de 350 colaboradores.</li>
+        <li>Trabalhos que levavam 5 horas pra resolver passaram a levar 30 minutos, com menos erro.</li>
+        <li>Meus Reels são feitos com IA, do roteiro à edição. É daí que saíram essas skills.</li>
+      </ul>
+      <div style="margin-top:26px;background:#0B0B0D;color:#F5F3EE;border-radius:20px;padding:26px 22px;border:1px solid rgba(240,122,26,.45);box-shadow:0 24px 50px rgba(0,0,0,.18),0 0 0 6px rgba(240,122,26,.08)">
+        <div style="font-size:12px;letter-spacing:3px;font-weight:800;color:#F07A1A;margin-bottom:10px">MEU NOME TÁ AQUI</div>
+        <div style="font-size:clamp(24px,5.6vw,34px);line-height:1.12;font-weight:900;letter-spacing:-.8px;text-wrap:balance">Meu nome tá nesse kit. Se fosse pra entregar coisa ruim, <span style="color:#F07A1A">você nem estaria vendo esse produto.</span></div>
+        <p style="color:#BDB8AE;margin:14px 0 0;font-size:15.5px">Cada skill aqui passou pelo meu crivo antes de entrar. É o mesmo padrão que eu uso no meu trabalho todo dia.</p>
+        <div style="margin-top:16px;font-weight:800;font-size:15px;color:#F5F3EE">Gabriel Neckel <span style="color:#7F7A71;font-weight:600">· @gabriel_neckell</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="preco" id="preco">
   <div class="w">
@@ -463,8 +451,8 @@ document.querySelectorAll('a.comprar').forEach(function (a) {
 var fixo = document.getElementById('fixo'), preco = document.getElementById('preco');
 addEventListener('scroll', function () {
   var r = preco.getBoundingClientRect();
-  var eqb = document.getElementById('equipe').getBoundingClientRect().bottom;
-  fixo.classList.toggle('on', eqb < 0 && (r.top > innerHeight || r.bottom < 0));
+  var hb = document.querySelector('.hero').getBoundingClientRect().bottom;
+  fixo.classList.toggle('on', hb < 0 && (r.top > innerHeight || r.bottom < 0));
 }, { passive: true });
 
 // aparecer ao rolar (sem JS, tudo já aparece)
