@@ -195,6 +195,11 @@ footer{padding:36px 0 120px;font-size:13px;color:var(--t3);text-align:center;bor
   footer{padding-bottom:40px}
 }
 @media(prefers-reduced-motion:reduce){.ticker div{animation:none}.rev,.msg{opacity:1;transform:none;transition:none}}
+.mais{margin-top:22px;border:1px solid var(--linha);border-radius:18px;background:var(--s1);padding:0}
+.mais summary{padding:16px 18px;font-size:15.5px;color:var(--t);border-bottom:0}
+.mais summary:after{color:var(--lj);right:18px;top:12px}
+.mais[open] summary{border-bottom:1px solid var(--linha)}
+.mais .resto{border:0;border-radius:0 0 18px 18px}
 </style>
 <!-- Pixel da Meta (conta CA03, pixel "Kit Executor"): conta visitas e cliques no botão de comprar -->
 <script>
@@ -218,12 +223,11 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
     <div>
       <div class="k">19 skills pro Claude · um copia e cola</div>
       <h1>Cola um pedido.<br>O Claude vira sua <em>equipe inteira</em>.</h1>
-      <p class="sub">Editor de vídeo, roteirista, copywriter, designer, dev de site, gestor de anúncio. O Claude instala as 19 skills sozinho, te faz umas perguntas e passa a trabalhar do <b style="color:var(--t)">seu</b> jeito, no <b style="color:var(--t)">seu</b> negócio.</p>
+      <p class="sub">Editor de vídeo, roteirista, copywriter, designer, dev de site. Instala sozinho, te faz umas perguntas e trabalha do <b style="color:var(--t)">seu</b> jeito.</p>
       <div class="acoes">
-        <a class="cta" href="#equipe">Quero ver minha equipe ↓</a>
-        <p class="mini"><b>R$ 39,90</b> · pagamento único · <b>7 dias de garantia</b><br>Funciona no Claude Code, no Claude do navegador e até no ChatGPT</p>
+        <a class="cta comprar" href="#preco">Quero minhas skills · R$ 39,90</a>
+        <p class="mini">Pagamento único · <b>7 dias de garantia</b> · acesso na hora<br>Claude Code, Claude do navegador e até ChatGPT</p>
       </div>
-      <div class="selos"><span>Claude Code</span><span>Claude site e app</span><span>ChatGPT e Gemini</span><span>Sem programar</span></div>
     </div>
     <div class="demo">
       <div class="rotulo-demo"><span>Instale copiando e colando</span> é só isso que você faz 👇</div>
@@ -249,57 +253,46 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
       <video src="vsl.mp4" poster="vsl.jpg" controls playsinline preload="metadata" style="width:100%;aspect-ratio:9/16;border-radius:20px;border:1px solid rgba(240,122,26,.4);box-shadow:0 30px 70px rgba(0,0,0,.5);background:#000"></video>
     </div>
     <p class="mini">Legenda e cortes feitos pela skill de edição que vem no kit.</p>
-    <div style="max-width:420px;margin:22px auto 0"><a class="cta comprar" href="#preco">Quero minhas skills</a></div>
   </div>
 </section>
 
 <section class="escuro-dor">
   <div class="w estreito">
-    <div class="k">Se você usa IA pra trabalhar</div>
     <h2>Você paga o Claude e ainda <em>faz tudo na mão</em>?</h2>
     <div class="dor">
-      <div>Grava o vídeo e perde a noite cortando silêncio e pondo legenda no CapCut.</div>
-      <div>Abre conversa nova e o Claude esqueceu tudo. Lá vai você explicar de novo quem você é.</div>
-      <div>Pede um texto e vem com cara de robô. Você passa mais tempo arrumando do que escrevendo.</div>
-      <div>Tem um produto, mas não sabe montar a oferta, a página nem o anúncio.</div>
-      <div>Baixa skill do GitHub, não sabe se é segura, não sabe instalar, e desiste.</div>
+      <div>Perde a noite cortando vídeo e pondo legenda no CapCut.</div>
+      <div>Abre conversa nova e tem que explicar tudo de novo.</div>
+      <div>Pede um texto e vem com cara de robô.</div>
     </div>
   </div>
 </section>
 
 <section>
   <div class="w">
-    <div class="k">Por que não é mais um pack de skill</div>
-    <h2>Skill solta no GitHub você já viu.<br><em>Isso aqui é outra coisa.</em></h2>
+    <h2>Não é mais um pack de skill. <em>É outra coisa.</em></h2>
     <div class="tres">
-      <div class="dif rev"><div class="n">01 · INSTALA SOZINHO</div><h3>Um copia e cola. Acabou.</h3><p>Você cola um pedido no Claude e ele baixa, instala e confere as 19 skills. Sem descompactar pasta, sem caçar configuração, sem terminal.</p></div>
-      <div class="dif rev"><div class="n">02 · APRENDE VOCÊ</div><h3>Ele te entrevista e se adapta.</h3><p>Seu nome, seu negócio, seu público, seu jeito de falar, suas cores. Todas as skills leem esse perfil. O roteiro sai com a sua voz; a página, com a sua marca.</p></div>
-      <div class="dif rev"><div class="n">03 · FAZ DE VERDADE</div><h3>Não é dica. É entrega.</h3><p>A skill de edição devolve o MP4 pronto. A de site coloca o site no ar. A de oferta monta preço, bônus e garantia. Testado antes de entrar no kit.</p></div>
+      <div class="dif rev"><div class="n">01 · INSTALA SOZINHO</div><h3>Um copia e cola. Acabou.</h3><p>O Claude baixa, instala e confere as 19. Sem terminal, sem configuração.</p></div>
+      <div class="dif rev"><div class="n">02 · APRENDE VOCÊ</div><h3>Te entrevista e se adapta.</h3><p>Seu negócio, seu público, seu jeito de falar, suas cores. Tudo sai com a sua cara.</p></div>
+      <div class="dif rev"><div class="n">03 · FAZ DE VERDADE</div><h3>Não é dica. É entrega.</h3><p>Sai o MP4 pronto, o site no ar, a oferta montada.</p></div>
     </div>
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div>
-<span>Editor de vídeo automático</span><span>Vídeo animado sem gravar</span><span>Roteiro viral</span><span>Comenta e recebe</span><span>Oferta irresistível</span><span>Página de vendas</span><span>Anúncio que vende</span><span>Site vibe code</span><span>Sistema sem código</span><span>Cara premium</span><span>Vendedor no WhatsApp</span><span>Espião de referência</span><span>Carrossel que salva</span><span>Cérebro do projeto</span><span>Economia de token</span><span>Texto humano</span><span>Caçador de skills</span><span>Fábrica de skills</span><span>Executor</span>
-<span>Editor de vídeo automático</span><span>Vídeo animado sem gravar</span><span>Roteiro viral</span><span>Comenta e recebe</span><span>Oferta irresistível</span><span>Página de vendas</span><span>Anúncio que vende</span><span>Site vibe code</span><span>Sistema sem código</span><span>Cara premium</span><span>Vendedor no WhatsApp</span><span>Espião de referência</span><span>Carrossel que salva</span><span>Cérebro do projeto</span><span>Economia de token</span><span>Texto humano</span><span>Caçador de skills</span><span>Fábrica de skills</span><span>Executor</span>
-</div></div>
-
-<section id="equipe" style="padding-top:64px">
+<section id="equipe" style="padding-top:24px">
   <div class="w">
     <div class="k">Sua equipe</div>
-    <h2>19 especialistas. <em>Trabalhando do seu jeito.</em></h2>
-    <p class="sub">Não precisa chamar pelo nome: você pede normal e o especialista certo entra.</p>
+    <h2>19 especialistas. <em>Você só pede.</em></h2>
 
     <div class="dep"><h3>As 6 que mais trabalham</h3><div class="grade">
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O editor</div><h4>Editor de vídeo automático</h4><p>Você joga o vídeo bruto na pasta. Sai cortado, com zoom, legenda palavra por palavra na cor da sua marca e música baixinha.</p><div class="fala">Você: <b>"edita o vídeo da pasta Brutos"</b></div><span class="req">Precisa do Claude Code</span></div>
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O animador</div><h4>Vídeo animado sem gravar</h4><p>Descreve o vídeo e recebe o MP4: texto animado, números, telas, câmera em movimento. Sem aparecer, sem pagar plataforma de vídeo.</p><div class="fala">Você: <b>"vídeo animado de 20 s sobre…"</b></div><span class="req">Precisa do Claude Code</span></div>
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O roteirista</div><h4>Roteiro viral</h4><p>A estrutura dos meus Reels: dor, prova, 3 passos, a virada e o "Comenta PALAVRA". Com nota, 3 ganchos e o que mostrar na tela.</p><div class="fala">Você: <b>"roteiro de 45 s sobre…"</b></div></div>
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O estrategista</div><h4>Oferta irresistível</h4><p>Monta a oferta inteira do seu produto ou serviço: promessa, nome, bônus, preço, garantia e resposta pra cada "vou pensar".</p><div class="fala">Você: <b>"cria a oferta do meu produto"</b></div></div>
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O dev</div><h4>Site vibe code</h4><p>Site da sua empresa, portfólio ou cardápio feito só conversando, conferido no celular e colocado no ar de graça.</p><div class="fala">Você: <b>"cria um site pra minha empresa"</b></div></div>
-      <div class="sk top rev"><span class="tag">ESTRELA</span><div class="papel">O designer de produto</div><h4>Cara premium</h4><p>Tira a cara de "feito por IA" do seu sistema, app ou site e deixa com cara de produto caro, sem quebrar nada.</p><div class="fala">Você: <b>"deixa meu sistema premium"</b></div></div>
+      <div class="sk top rev"><div class="papel">O editor</div><h4>Editor de vídeo automático</h4><p>Joga o vídeo bruto. Sai cortado, com zoom, legenda e música.</p><span class="req">Precisa do Claude Code</span></div>
+      <div class="sk top rev"><div class="papel">O animador</div><h4>Vídeo animado sem gravar</h4><p>Descreve o vídeo e recebe o MP4. Sem aparecer.</p><span class="req">Precisa do Claude Code</span></div>
+      <div class="sk top rev"><div class="papel">O roteirista</div><h4>Roteiro viral</h4><p>A estrutura dos meus Reels, com 3 ganchos e nota.</p></div>
+      <div class="sk top rev"><div class="papel">O estrategista</div><h4>Oferta irresistível</h4><p>Promessa, bônus, preço e garantia do seu produto.</p></div>
+      <div class="sk top rev"><div class="papel">O dev</div><h4>Site vibe code</h4><p>Seu site feito conversando e colocado no ar de graça.</p></div>
+      <div class="sk top rev"><div class="papel">O designer</div><h4>Cara premium</h4><p>Tira a cara de "feito por IA" do seu sistema ou site.</p></div>
     </div></div>
 
-    <div class="dep"><h3>E mais 13 no time</h3><div class="resto rev">
+    <details class="mais"><summary>Ver as outras 13</summary><div class="resto">
       <div><b>Comenta e recebe</b><span>material do direct + automação do ManyChat</span></div>
       <div><b>Carrossel que salva</b><span>texto e imagens prontas em 1080x1350</span></div>
       <div><b>Espião de referência</b><span>o padrão dos perfis que bombam + 10 ideias</span></div>
@@ -313,52 +306,9 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
       <div><b>Caçador de skills</b><span>confere se uma skill é segura antes de instalar</span></div>
       <div><b>Fábrica de skills</b><span>cria uma skill nova com o seu jeito</span></div>
       <div><b>Executor</b><span>o gerente: instala, te entrevista e diz por onde começar</span></div>
-    </div></div>
-
-    <div style="max-width:460px;margin:40px auto 0"><a class="cta comprar" href="#preco">Quero minhas skills · R$ 39,90</a></div>
+    </div></details>
   </div>
 </section>
-
-
-
-
-
-
-<section class="claro">
-  <div class="w">
-    <div class="k">Ele aprende você</div>
-    <h2>A mesma skill. <em>Um resultado diferente pra cada pessoa.</em></h2>
-    <p class="sub">Na instalação, o Claude te faz 8 perguntas, uma por vez. Vira um perfil que todas as skills leem antes de trabalhar.</p>
-    <div class="eu" style="grid-template-columns:1fr;gap:0">
-      <div class="perfil rev"><div class="tt2">PERFIL · KIT EXECUTOR (exemplo)</div>
-- Nome: <b>Ana</b><br>
-- O que faz: <b>nutricionista, atende online</b><br>
-- Público: <b>mulheres de 25 a 40 que já tentaram dieta e desistiram</b><br>
-- Objetivo (90 dias): <b>crescer no Instagram e lotar a agenda</b><br>
-- Tom de voz: <b>próxima, direta, sem termo técnico, usa "bora"</b><br>
-- Cores: <b>verde-oliva e creme</b></div>
-    </div>
-    <div class="antesdepois">
-      <div class="rev"><small>SKILL GENÉRICA DO GITHUB</small>"Aqui está um roteiro sobre alimentação saudável: Olá! Hoje vamos falar sobre a importância de uma alimentação equilibrada…"</div>
-      <div class="rev"><small>COM O KIT EXECUTOR</small>"Você toma café da manhã 'saudável' e às 10h tá morrendo de fome? Bora ver o erro que eu mais vejo nas pacientes que chegam em mim…" <span style="color:#8a857b">(e a legenda, a capa e a palavra do comentário, na cor verde-oliva)</span></div>
-    </div>
-  </div>
-</section>
-
-
-
-<section>
-  <div class="w estreito">
-    <div class="k">E ainda vem junto</div>
-    <h2>Os <em>bônus</em></h2>
-    <div class="bonus">
-      <div class="rev"><i>⚡</i><span><b>Página "Comece aqui" com 1 botão de copiar</b><small>Você toca, cola no Claude e pronto. Embaixo, o plano B pra cada situação, se algo não funcionar de primeira.</small></span></div>
-      <div class="rev"><i>🔁</i><span><b>Versões pra Claude site/app, ChatGPT e Gemini</b><small>Não usa o Claude Code? O kit funciona no Claude do navegador e vira guia no ChatGPT e no Gemini.</small></span></div>
-      <div class="rev"><i>🎓</i><span><b>Os R$ 39,90 voltam no curso</b><small>Quando o meu curso abrir, o valor do kit vira desconto pra você.</small></span></div>
-    </div>
-  </div>
-</section>
-
 
 <section class="claro">
   <div class="w eu">
@@ -366,19 +316,12 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
     <div>
       <div class="k">Quem fez</div>
       <h2>Gabriel <em>Neckel</em></h2>
-      <p><b>Empresário, mentor e estrategista de IA.</b> Há mais de 2 anos eu desenvolvo sistemas e aplicativos com vibe code, só conversando com a inteligência artificial.</p>
+      <p><b>Empresário e estrategista de IA.</b> Não sou programador: construo sistemas só conversando com a IA.</p>
       <ul class="provas">
-        <li>Estou no mercado digital há mais de 4 anos.</li>
         <li>Meus sistemas rodam numa empresa com mais de 350 colaboradores.</li>
-        <li>Trabalhos que levavam 5 horas pra resolver passaram a levar 30 minutos, com menos erro.</li>
-        <li>Meus Reels são feitos com IA, do roteiro à edição. É daí que saíram essas skills.</li>
+        <li>Um trabalho de 5 horas passou a levar 30 minutos, com menos erro.</li>
+        <li>Meus Reels são feitos com IA. É daí que saíram essas skills.</li>
       </ul>
-      <div style="margin-top:26px;background:#0B0B0D;color:#F5F3EE;border-radius:20px;padding:26px 22px;border:1px solid rgba(240,122,26,.45);box-shadow:0 24px 50px rgba(0,0,0,.18),0 0 0 6px rgba(240,122,26,.08)">
-        <div style="font-size:12px;letter-spacing:3px;font-weight:800;color:#F07A1A;margin-bottom:10px">MEU NOME TÁ AQUI</div>
-        <div style="font-size:clamp(24px,5.6vw,34px);line-height:1.12;font-weight:900;letter-spacing:-.8px;text-wrap:balance">Meu nome tá nesse kit. Se fosse pra entregar coisa ruim, <span style="color:#F07A1A">você nem estaria vendo esse produto.</span></div>
-        <p style="color:#BDB8AE;margin:14px 0 0;font-size:15.5px">Cada skill aqui passou pelo meu crivo antes de entrar. É o mesmo padrão que eu uso no meu trabalho todo dia.</p>
-        <div style="margin-top:16px;font-weight:800;font-size:15px;color:#F5F3EE">Gabriel Neckel <span style="color:#7F7A71;font-weight:600">· @gabriel_neckell</span></div>
-      </div>
     </div>
   </div>
 </section>
@@ -390,43 +333,29 @@ fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currenc
     <div class="caixa">
       <ul>
         <li><b>19 skills</b> que instalam com um copia e cola</li>
-        <li><b>Entrevista de boas-vindas</b>: tudo adaptado a você</li>
-        <li><b>Editor de vídeo</b> e <b>vídeo animado</b> que entregam o MP4</li>
-        <li><b>Oferta, página, anúncio e WhatsApp</b> pra vender</li>
-        <li><b>Site, sistema e cara premium</b> pra construir</li>
+        <li><b>Tudo adaptado a você</b> na instalação</li>
+        <li><b>Página "Comece aqui"</b> com 1 botão de copiar</li>
         <li>Versões pra <b>Claude site/app, ChatGPT e Gemini</b></li>
-        <li><b>Valor de volta</b> quando o curso abrir</li>
+        <li><b>Valor de volta</b> quando o meu curso abrir</li>
       </ul>
-      <div style="text-align:left;margin:0 0 20px;padding:14px 16px;border-radius:14px;background:rgba(240,122,26,.1);border:1px solid rgba(240,122,26,.35);font-size:14.5px;color:var(--t2)"><b style="color:var(--t)">Oferta de pré-lançamento.</b> O Kit Executor fica à venda só enquanto o meu curso está em produção. Quando o curso lançar, esta página sai do ar e as skills ficam só pra quem estiver dentro do curso. Quem comprar antes continua com o kit.</div>
-      <div class="de">Uns R$ 2 por skill</div>
       <div class="preco-v"><small>R$</small>39,90</div>
-      <div class="de" style="margin-bottom:18px">pagamento único · sem mensalidade</div>
+      <div class="de" style="margin-bottom:18px">pagamento único · uns R$ 2 por skill</div>
       <a class="cta comprar" href="#preco">Quero minhas skills agora</a>
       <p class="mini">Pix ou cartão · acesso na hora pelo e-mail</p>
-      <div class="garantia"><i>🛡️</i><span><b>7 dias de garantia.</b> Instalou e não gostou? Pede o reembolso pela própria Kiwify e recebe tudo de volta. Sem pergunta.</span></div>
+      <div class="garantia"><i>🛡️</i><span><b>7 dias de garantia.</b> Não gostou? Pede o reembolso pela Kiwify e recebe tudo de volta.</span></div>
     </div>
   </div>
 </section>
 
 <section class="claro">
   <div class="w estreito">
-    <div class="duas" style="margin-top:0">
-      <div class="sim"><h3>É pra você se</h3><ul><li>Já usa (ou quer usar) o Claude pra trabalhar</li><li>Cria conteúdo e quer tempo de volta</li><li>Tem negócio ou produto e quer vender mais</li><li>Quer construir site ou sistema sem programar</li><li>Está começando e quer algo que funcione de primeira</li></ul></div>
-      <div class="nao"><h3>Não é pra você se</h3><ul><li>Procura "dinheiro dormindo" (aqui não tem essa promessa)</li><li>Quer que a IA faça tudo sem você conferir</li><li>Quer um curso longo: isso é ferramenta pronta pra usar hoje</li></ul></div>
-    </div>
-    <div style="margin-top:56px">
-      <div class="k">Dúvidas</div>
-      <h2>Perguntas <em>que todo mundo faz</em></h2>
-      <details><summary>Preciso pagar o Claude?</summary><p>Pra experiência completa (instalar com um copia e cola, editar vídeo, vídeo animado), sim: o Claude Code vem no plano pago do Claude, e o Pro já serve. Sem plano pago, 17 das 19 skills funcionam no Claude do navegador (a central de ajuda oficial diz que skills funcionam nos planos dele, inclusive no grátis) e também viram guia no ChatGPT e no Gemini.</p></details>
-      <details><summary>Nunca usei o Claude Code. Vou conseguir?</summary><p>Vai. Você só copia um pedido e cola. O próprio Claude explica cada passo, pede licença antes de mexer em qualquer coisa e conversa com você em português simples.</p></details>
-      <details><summary>O que eu preciso ter no computador pro editor de vídeo?</summary><p>Nada além do Claude Code. Na primeira vez que você pedir um vídeo, a skill confere e instala, com o seu ok, os programas grátis que ela usa (FFmpeg e Whisper). Funciona no Mac e no Windows; no Mac com chip M é bem rápido.</p></details>
-      <details><summary>Como eu recebo?</summary><p>Logo depois do pagamento, a Kiwify manda o acesso no seu e-mail. Lá tem a página "Comece aqui" com o botão de copiar.</p></details>
-      <details><summary>Dá pra usar no celular?</summary><p>Pra instalar e pra editar vídeo, use o computador. Depois de instalado, as skills de texto (roteiro, oferta, WhatsApp, texto humano) você usa onde usa o Claude.</p></details>
-      <details><summary>Vou ganhar dinheiro com isso?</summary><p>O kit não promete dinheiro. Ele te dá uma equipe pra produzir mais rápido e com mais qualidade. O que você faz com isso é com você.</p></details>
-      <details><summary>E se eu não gostar?</summary><p>7 dias de garantia. Pede o reembolso pela Kiwify e recebe de volta.</p></details>
-      <details><summary>Travei depois de comprar. E aí?</summary><p>A página "Comece aqui" tem o plano B pra cada situação. Não resolveu? Me chama no direct do Instagram @gabriel_neckell com o print.</p></details>
-      <div style="max-width:460px;margin:36px auto 0"><a class="cta comprar" href="#preco">Quero minhas skills</a></div>
-    </div>
+    <h2>Dúvidas</h2>
+    <details><summary>Preciso pagar o Claude?</summary><p>Pra experiência completa (instalar com um copia e cola e editar vídeo), sim: o plano Pro já serve. Sem plano pago, 17 das 19 skills funcionam no Claude do navegador e também no ChatGPT e no Gemini.</p></details>
+    <details><summary>Nunca usei o Claude Code. Vou conseguir?</summary><p>Vai. Você só copia e cola um pedido. O próprio Claude explica cada passo em português simples e pede licença antes de mexer em qualquer coisa.</p></details>
+    <details><summary>Como eu recebo?</summary><p>Logo depois do pagamento, chega no seu e-mail. Lá tem a página "Comece aqui" com o botão de copiar e o plano B se algo travar. Travou mesmo assim? Me chama no direct @gabriel_neckell.</p></details>
+    <details><summary>Dá pra usar no celular?</summary><p>Pra instalar e editar vídeo, use o computador. Depois, as skills de texto funcionam onde você usa o Claude.</p></details>
+    <details><summary>Vou ganhar dinheiro com isso?</summary><p>O kit não promete dinheiro. Ele te ajuda a produzir mais rápido e melhor. O resto é com você.</p></details>
+    <div style="max-width:460px;margin:36px auto 0"><a class="cta comprar" href="#preco">Quero minhas skills · R$ 39,90</a></div>
   </div>
 </section>
 
