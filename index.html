@@ -190,6 +190,18 @@ footer{padding:36px 0 120px;font-size:13px;color:var(--t3);text-align:center;bor
 }
 @media(prefers-reduced-motion:reduce){.ticker div{animation:none}.rev,.msg{opacity:1;transform:none;transition:none}}
 </style>
+<!-- Pixel da Meta (conta CA03, pixel "Kit Executor"): conta visitas e cliques no botão de comprar -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4623660254581328');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'Kit Executor', value: 39.90, currency: 'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4623660254581328&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 
@@ -439,6 +451,13 @@ footer{padding:36px 0 120px;font-size:13px;color:var(--t3);text-align:center;bor
 // Link do checkout da Kiwify: colar entre as aspas quando o produto existir
 var CHECKOUT = "https://pay.kiwify.com.br/6JDc5lY";
 if (CHECKOUT) document.querySelectorAll('a.comprar').forEach(function (a) { a.href = CHECKOUT; });
+
+// conta no pixel cada clique em "comprar" (vai pro checkout da Kiwify)
+document.querySelectorAll('a.comprar').forEach(function (a) {
+  a.addEventListener('click', function () {
+    if (window.fbq && a.href.indexOf('kiwify') > -1) fbq('trackCustom', 'CliqueComprar', {content_name: 'Kit Executor'});
+  });
+});
 
 // barra fixa no celular
 var fixo = document.getElementById('fixo'), preco = document.getElementById('preco');
