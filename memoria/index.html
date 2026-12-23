@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="robots" content="noindex">
+<title>Memória pra sua IA · Gabriel Neckel</title>
+<meta name="description" content="Explica uma vez e a IA lembra. O pedido pronto pra copiar e onde colar no ChatGPT, no Claude e no Claude Code.">
+<meta property="og:title" content="Explica uma vez. A IA lembra.">
+<meta property="og:description" content="O pedido pronto pra copiar e onde colar no ChatGPT, no Claude e no Claude Code.">
+<meta property="og:image" content="https://gabrielneckel.com.br/memoria/gabriel.jpg">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B0B0D;--s1:#131316;--s2:#1B1B20;--linha:rgba(255,255,255,.10);--t:#F5F3EE;--t2:#C3BEB4;--t3:#918C82;--lj:#FF7A2E;--lj2:#FFA25C;--ok:#4DF0AE;--papel:#F3F0E9;--tinta:#17140F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--t);font:500 17px/1.55 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.w{max-width:640px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--lj2);outline-offset:3px;border-radius:12px}
+h1,h2{margin:0;font-weight:900;text-wrap:balance}
+h1{font-size:clamp(42px,12.4vw,66px);line-height:.98;letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--lj)}
+h2{font-size:clamp(25px,7vw,32px);line-height:1.1;letter-spacing:-.02em}
+p{margin:0}
+.topo{position:relative;overflow:hidden;padding:22px 0 46px}
+.topo:before{content:"";position:absolute;left:-180px;top:-220px;width:620px;height:560px;background:radial-gradient(closest-side,rgba(255,106,26,.20),transparent);pointer-events:none}
+.quem{position:relative;display:flex;align-items:center;gap:12px;font-size:15px;font-weight:700;margin-bottom:38px}
+.quem img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 12%}
+.quem span{display:block;font-weight:500;font-size:14px;color:var(--t3)}
+.sub{margin-top:18px;font-size:18px;color:var(--t2);max-width:32em}
+.sub b{color:var(--t);font-weight:700}
+.bt{display:flex;width:100%;min-height:60px;align-items:center;justify-content:center;gap:12px;border:0;border-radius:16px;background:linear-gradient(180deg,var(--lj2),var(--lj));color:#180A02;font-weight:800;font-size:18px;padding:14px 20px;box-shadow:0 12px 34px rgba(255,106,26,.26),inset 0 1px 0 rgba(255,255,255,.4);transition:transform .12s,background .2s}
+.bt:active{transform:scale(.985)}
+.bt svg{width:21px;height:21px;flex:none}
+.bt.ok{background:var(--ok);box-shadow:0 12px 34px rgba(77,240,174,.2)}
+.topo .bt{margin-top:28px}
+.depois{display:none;margin-top:14px;padding:16px;border-radius:16px;background:var(--s1);border:1px solid rgba(77,240,174,.35);font-size:16px}
+.depois.on{display:block}
+.abre{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.abre a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:12px;background:var(--s2);border:1px solid var(--linha);text-decoration:none;font-weight:700;font-size:16px}
+/* a ficha: o que a pessoa leva */
+.ficha{position:relative;margin:46px 0 0;background:var(--papel);color:var(--tinta);border-radius:4px 18px 18px 18px;padding:24px 20px 20px;box-shadow:0 34px 70px rgba(0,0,0,.6)}
+.ficha:before{content:"MEMÓRIA";position:absolute;left:0;top:-30px;height:31px;padding:0 18px;border-radius:12px 12px 0 0;background:var(--papel);font-weight:900;font-size:14px;letter-spacing:.06em;line-height:36px}
+.ficha i{position:absolute;right:16px;top:-28px;font-style:normal;font-size:13px;font-weight:600;color:var(--t3)}
+.ficha dl{margin:0;display:grid;gap:13px}
+.ficha dt{font-weight:800;font-size:13px;color:#A8420B}
+.ficha dd{margin:1px 0 0;font-size:16px;line-height:1.42;font-weight:600}
+section{padding:46px 0;border-top:1px solid var(--linha)}
+.passo{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:start}
+.n{width:40px;height:40px;border-radius:50%;border:2px solid var(--lj);color:var(--lj);font-weight:900;font-size:18px;display:grid;place-items:center}
+.passo h2{padding-top:3px}
+.passo p{grid-column:2;color:var(--t2);margin-top:8px}
+.passo p b{color:var(--t)}
+.cx{margin-top:22px}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:500 14px/1.6 "JetBrains Mono",ui-monospace,monospace;color:#E6E1D7;background:var(--s1);border:1px solid var(--linha);border-radius:16px;padding:18px;max-height:230px;overflow:auto;-webkit-overflow-scrolling:touch}
+.cx .bt{margin-top:12px}
+.abas{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:14px;background:var(--s1);border:1px solid var(--linha)}
+.abas button{min-height:46px;border:0;border-radius:11px;background:none;font-weight:700;font-size:15px;color:var(--t2);padding:4px}
+.abas [aria-selected=true]{background:var(--t);color:var(--tinta)}
+.p{display:none;margin-top:18px}
+.p.on{display:block}
+ol{margin:0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:a}
+ol li{position:relative;padding-left:26px;counter-increment:a;color:var(--t2)}
+ol li:before{content:counter(a) ".";position:absolute;left:0;font-weight:800;color:var(--t3)}
+ol b{color:var(--t);font-weight:700}
+.nota{margin-top:16px;font-size:15px;color:var(--t3)}
+.dia{display:grid;gap:16px;margin-top:22px}
+.dia div{padding-left:16px;border-left:3px solid var(--linha)}
+.dia .f{border-color:var(--lj)}
+.dia b{display:block;font-weight:800}
+.dia p{color:var(--t2)}
+kbd{font:500 .92em "JetBrains Mono",ui-monospace,monospace;background:var(--s2);border:1px solid var(--linha);border-radius:7px;padding:2px 8px;color:var(--t)}
+.fim p{color:var(--t2);margin-top:12px}
+.link{display:inline-flex;align-items:center;min-height:48px;margin-top:10px;font-weight:800;color:var(--lj2);text-underline-offset:5px}
+footer{padding:26px 0 calc(40px + env(safe-area-inset-bottom));font-size:14px;color:var(--t3);border-top:1px solid var(--linha)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="topo"><div class="w">
+  <div class="quem"><img src="gabriel.jpg" alt="" width="42" height="42"><div>Gabriel Neckel<span>@gabriel_neckell</span></div></div>
+  <h1>Explica uma vez. <em>A&nbsp;IA lembra.</em></h1>
+  <p class="sub">Copia um pedido, responde umas perguntas e guarda a ficha que ela te devolve. <b>Serve no ChatGPT, no Claude ou na IA que você já usa.</b></p>
+  <button class="bt" data-copia="p1" data-dep="d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.500V4.500A1.500 1.500 0 0 1 4.500 3h9A1.500 1.500 0 0 1 15 4.500V5"/></svg><span>Copiar o pedido</span></button>
+  <div class="depois" id="d1" role="status">Copiado. Agora abre a sua IA numa conversa nova, cola e manda.
+    <div class="abre"><a href="https://chatgpt.com/" target="_blank" rel="noopener">Abrir ChatGPT</a><a href="https://claude.ai/new" target="_blank" rel="noopener">Abrir Claude</a></div></div>
+  <div class="ficha"><i>exemplo</i><dl>
+    <div><dt>Quem eu sou</dt><dd>Tenho uma confeitaria pequena e vendo por encomenda.</dd></div>
+    <div><dt>Como falar comigo</dt><dd>Curto e direto. Sem palavra difícil.</dd></div>
+    <div><dt>Onde paramos</dt><dd>Cardápio novo pronto. Falta a tabela de preço dos bolos.</dd></div>
+    <div><dt>Decisões</dt><dd>12/12: não faço mais entrega na segunda.</dd></div>
+    <div><dt>Não repetir</dt><dd>Legenda cheia de emoji. Ninguém comentou.</dd></div>
+  </dl></div>
+</div></header>
+<main>
+<section><div class="w">
+  <div class="passo"><div class="n">1</div><h2>Cola o pedido na sua IA</h2><p>É este texto aqui. Não precisa mudar nada.</p></div>
+  <div class="cx"><pre id="p1" tabindex="0">Vamos montar a minha MEMÓRIA: um texto que eu vou colar nas instruções de um Projeto, pra você saber de mim em toda conversa.
+
+1) Me entreviste, uma pergunta por vez, no máximo 7: quem eu sou e o que faço; como gosto que você responda; em que estou trabalhando; o que está pronto ou pela metade; qual o próximo passo; o que já decidi; o que já deu errado. Se eu não souber, pule.
+
+2) Depois me entregue um bloco só, pra copiar, até 40 linhas: QUEM EU SOU, COMO FALAR COMIGO, ONDE PARAMOS (com próximo passo), DECISÕES (com dia e mês), NÃO REPETIR e REGRAS.
+
+3) Em REGRAS, copie: "No começo da conversa, diga em 3 linhas onde paramos e o próximo passo. Se eu pedir algo contra uma decisão, avise antes. Não invente. Nunca guarde senha, CPF nem nome ou dado de cliente. Quando eu escrever SALVAR, devolva este texto inteiro atualizado, com estas regras, sem decisão vencida, e me lembre de trocar o antigo nas instruções."
+
+Comece pela primeira pergunta.</pre><button class="bt" data-copia="p1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.500V4.500A1.500 1.500 0 0 1 4.500 3h9A1.500 1.500 0 0 1 15 4.500V5"/></svg><span>Copiar o pedido</span></button></div>
+</div></section>
+<section><div class="w">
+  <div class="passo"><div class="n">2</div><h2>Responde do seu jeito</h2><p>Ela pergunta uma coisa por vez. <b>Aperta o microfone e fala</b>, sem se preocupar em falar bonito. No fim ela te entrega a ficha num bloco. Copia o bloco inteiro.</p></div>
+</div></section>
+<section><div class="w">
+  <div class="passo"><div class="n">3</div><h2>Guarda onde ela lê sempre</h2><p>Escolhe a sua IA e segue os cliques. É a parte que faz ela lembrar.</p></div>
+  <div class="cx">
+    <div class="abas" role="tablist" aria-label="Qual IA você usa">
+      <button role="tab" id="t1" aria-controls="g1" aria-selected="true">ChatGPT</button>
+      <button role="tab" id="t2" aria-controls="g2" aria-selected="false" tabindex="-1">Claude</button>
+      <button role="tab" id="t3" aria-controls="g3" aria-selected="false" tabindex="-1">Outra IA</button>
+    </div>
+    <div class="p on" id="g1" role="tabpanel" aria-labelledby="t1"><ol>
+      <li>No menu do lado, em <b>Projetos</b>, clica no <b>+</b> e cria um projeto com o nome do seu trabalho.</li>
+      <li>Dentro dele, clica nos <b>três pontinhos</b> lá em cima e abre <b>Configurações do projeto</b>.</li>
+      <li>Cola a ficha em <b>Instruções</b> e salva.</li>
+      <li>Daqui pra frente, abre as conversas <b>dentro desse projeto</b>. Fora dele, ela não lê a ficha.</li></ol>
+      <p class="nota">Funciona na conta grátis. Pra colar a ficha, é mais fácil pelo computador.</p></div>
+    <div class="p" id="g2" role="tabpanel" aria-labelledby="t2"><ol>
+      <li>No menu do lado, abre <b>Projetos</b> e clica em <b>+ Novo projeto</b>.</li>
+      <li>Dá o nome do seu trabalho e cria.</li>
+      <li>Clica em <b>Definir instruções do projeto</b>, cola a ficha e salva.</li>
+      <li>Daqui pra frente, abre as conversas <b>dentro desse projeto</b>. Fora dele, ela não lê a ficha.</li></ol>
+      <p class="nota">Funciona na conta grátis, com até 5 projetos.</p></div>
+    <div class="p" id="g3" role="tabpanel" aria-labelledby="t3"><ol>
+      <li>Salva a ficha nas <b>Notas</b> do celular.</li>
+      <li>Toda vez que abrir uma conversa nova, cola a ficha como <b>primeira mensagem</b>.</li>
+      <li>Se a sua IA tiver um lugar de instruções fixas, cola lá e pula o passo 2.</li></ol></div>
+  </div>
+</div></section>
+<section><div class="w">
+  <h2>No dia a dia é só isso</h2>
+  <div class="dia">
+    <div><b>Quando começar</b><p>Abre uma conversa nova no projeto e manda <kbd>onde paramos?</kbd></p></div>
+    <div class="f"><b>Quando terminar</b><p>Escreve <kbd>SALVAR</kbd>. Ela devolve a ficha atualizada e você cola no lugar da antiga. Se pular essa parte, amanhã ela lembra só do que estava na ficha velha.</p></div>
+    <div><b>O que não colocar</b><p>Senha, CPF, cartão e dado de cliente. Ela não precisa disso pra te ajudar.</p></div>
+  </div>
+</div></section>
+<section id="claude-code"><div class="w">
+  <h2>Usa o Claude Code? Ele salva sozinho</h2>
+  <p style="color:var(--t2);margin-top:10px">É o jeito que eu uso. Abre o Claude Code na pasta do seu projeto e cola este pedido. Ele cria 3 arquivos, lê no começo de cada conversa e atualiza no fim. Você não escreve SALVAR nenhuma vez.</p>
+  <div class="cx"><pre id="p2" tabindex="0">Crie uma skill chamada cerebro-do-projeto (em ~/.claude/skills/cerebro-do-projeto/SKILL.md) e, na raiz desta pasta, 3 arquivos já preenchidos com o que há aqui, sem inventar:
+1) ESTADO-ATUAL.md: nota nova no topo, curta, com data e hora: feito, pela metade, falta de mim.
+2) DECISOES.md: o que eu decidi, com data e o porquê. A mais nova vale; a antiga fica "(substituída em DD/MM)".
+3) APRENDIZADOS.md: o que deu errado e a regra pra não repetir. Nada de diário.
+REGRAS DA SKILL: no começo da conversa, ler os 3 e dizer em até 4 linhas onde paramos e o próximo passo. No fim de cada etapa, atualizar sem eu pedir. Se eu pedir algo contra uma decisão, avisar antes ("Em DD/MM você decidiu X. Quer trocar?"). Nunca guardar senha, chave ou dado de cliente.
+Acrescente no CLAUDE.md desta pasta, sem apagar nada: "No começo da conversa, leia ESTADO-ATUAL.md, DECISOES.md e APRENDIZADOS.md e diga onde paramos. No fim de cada etapa, atualize os 3."</pre><button class="bt" data-copia="p2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.500V4.500A1.500 1.500 0 0 1 4.500 3h9A1.500 1.500 0 0 1 15 4.500V5"/></svg><span>Copiar o pedido do Claude Code</span></button></div>
+</div></section>
+<section class="fim"><div class="w">
+  <h2>Montou a sua?</h2>
+  <p>Volta no direct e me conta o que ela falou quando você perguntou "onde paramos?". Eu quero ver.</p>
+  <p>A minha equipe de IA tem 19 skills, e essa memória é uma delas. Tem também a que edita vídeo, a que faz site e a que escreve página de vendas.</p>
+  <a class="link" href="https://gabrielneckel.com.br/">Conhecer a minha equipe</a>
+</div></section>
+</main>
+<footer><div class="w">Feito por Gabriel Neckel conversando com o Claude. Os nomes dos botões foram conferidos nas páginas de ajuda do ChatGPT e do Claude em dezembro de 2026.</div></footer>
+<script>
+function copia(t){
+  function plano(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+  if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(function(){return true},plano);
+  return Promise.resolve(plano());
+}
+document.querySelectorAll('[data-copia]').forEach(function(b){
+  var s=b.querySelector('span'),o=s.textContent,h;
+  b.addEventListener('click',function(){
+    var pre=document.getElementById(b.dataset.copia);
+    copia(pre.textContent.trim()).then(function(ok){
+      clearTimeout(h);
+      if(ok){b.classList.add('ok');s.textContent='Copiado';var d=b.dataset.dep&&document.getElementById(b.dataset.dep);if(d)d.classList.add('on')}
+      else{var r=document.createRange();r.selectNodeContents(pre);var g=getSelection();g.removeAllRanges();g.addRange(r);pre.scrollIntoView({block:'center'});s.textContent='Segura no texto e copia'}
+      h=setTimeout(function(){b.classList.remove('ok');s.textContent=o},2600);
+    });
+  });
+});
+var ts=[].slice.call(document.querySelectorAll('[role=tab]'));
+function abre(t,f){ts.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on',on)});if(f)t.focus()}
+ts.forEach(function(t,i){t.addEventListener('click',function(){abre(t)});t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();abre(ts[(i+d+ts.length)%ts.length],true)}})});
+</script>
+</body>
+</html>
