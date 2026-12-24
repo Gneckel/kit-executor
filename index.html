@@ -4,205 +4,308 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google" content="notranslate">
-<title>Equipe Executor</title>
-<meta name="claude:search" content="Página de vendas da Equipe Executor: um diretor e 12 especialistas de IA que trabalham dentro do Claude. Mostra um pedido de anúncio sendo feito, os 12 crachás da equipe, preço, garantia e dúvidas. Visual escuro com laranja.">
-<meta name="description" content="Um diretor e 12 especialistas de IA dentro do seu Claude. Anúncio, página, campanha, resposta de cliente. Você pede, a equipe faz, e nada sai sem o seu ok.">
-<meta property="og:title" content="Equipe Executor: 12 especialistas de IA no seu Claude">
-<meta property="og:description" content="Você pede pro diretor. A equipe faz. Nada sai sem o seu ok.">
-<meta property="og:image" content="https://gabrielneckel.com.br/gabriel.jpg">
-<meta name="theme-color" content="#0f1012">
+<title>Equipe Executor: 12 especialistas dentro do Claude</title>
+<meta name="description" content="Você fala o que precisa e 12 especialistas de IA entregam: vídeo, carrossel, anúncio, página e resposta pra cliente.">
+<meta property="og:title" content="Você fala o que precisa. 12 especialistas entregam pronto.">
+<meta property="og:description" content="Uma equipe de IA pro seu negócio, dentro do Claude. Pagamento único.">
+<meta property="og:image" content="https://gabrielneckel.com.br/capa.jpg">
+<meta name="theme-color" content="#0b0a09">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Geist:wght@400..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0f1012;--s:#191a1e;--s2:#222429;--l:#33353c;--t:#f5f3ee;--t2:#bdb8ae;--lj:#ff7a2b;--pr:#160a02;--ok:#5fd38d;--off:#f3f0e9}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--t);font:500 17px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-section,header,footer{padding-inline:max(5vw,18px)}
-section{padding-block:clamp(52px,8vw,96px)}
-.w{max-width:1120px;margin:auto}
-h1,h2,h3{margin:0;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(36px,8.4vw,60px);line-height:1.03;letter-spacing:-.035em}
-h2{font-size:clamp(29px,6vw,44px);line-height:1.08;letter-spacing:-.03em;margin-bottom:14px}
-h3{font-size:20px;line-height:1.2;letter-spacing:-.015em}
-p{margin:0 0 14px}
-.sub{color:var(--t2);font-size:clamp(17px,2.6vw,20px);max-width:58ch}
-header{border-bottom:1px solid var(--l)}
-header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;height:62px;font-weight:800;letter-spacing:-.01em}
-header a{color:var(--t);font-size:14px;text-decoration:none;border:1px solid var(--l);padding:11px 15px;border-radius:10px;white-space:nowrap}
-.bt{display:block;text-align:center;background:var(--lj);color:var(--pr);font-weight:800;font-size:18px;line-height:1.25;text-decoration:none;padding:19px 22px;border-radius:14px;max-width:430px}
-.bt:hover{background:#ff8d49}
-a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.mini{font-size:14px;color:var(--t2);margin:12px 0 0}
-/* topo */
-.topo{display:grid;gap:40px;align-items:center}
-.topo .sub{margin:20px 0 26px}
-.fone{background:#08090a;border:1px solid var(--l);border-radius:30px;padding:10px;max-width:430px;width:100%;margin-inline:auto;box-shadow:0 40px 90px #000a,0 0 120px #ff7a2b22}
-.fone>div{background:var(--s);border-radius:22px;padding:14px;display:grid;gap:9px;font-size:15px;line-height:1.42}
-.quem{display:flex;gap:10px;align-items:center;font-weight:700;padding-bottom:10px;border-bottom:1px solid var(--l)}
-.quem svg{width:36px;height:36px;padding:8px;border-radius:50%;background:var(--lj);stroke:var(--pr)}
-.quem small{display:block;font-weight:500;color:var(--t2);font-size:13px}
-.m{padding:10px 13px;border-radius:14px;max-width:90%;background:var(--s2)}
-.eu{justify-self:end;background:#5a2a0b}
-.faz{list-style:none;margin:0;padding:4px 13px;border:1px solid var(--l);border-radius:14px}
-.faz li{display:flex;gap:9px;align-items:center;padding:7px 0}
-.faz li+li{border-top:1px solid var(--l)}
-.faz svg{width:18px;height:18px;flex:none;stroke:var(--lj)}
-.faz b{font-weight:700}
-.faz i{margin-left:auto;font-style:normal;color:var(--ok);font-size:13px;font-weight:700}
-.m ol{margin:6px 0 0;padding-left:20px}
-.ex{font-size:13px;color:var(--t2);text-align:center;margin:12px 0 0}
-svg{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-/* trabalhos */
-.claro{background:var(--off);color:#17150f}
-.claro .sub{color:#4d483f}
-.tr{display:grid;gap:44px;margin-top:38px}
-.tr article{display:grid;gap:18px;align-items:center}
-.tr p{color:#4d483f;margin:10px 0 0}
-.painel{background:#fff;border:1px solid #ded8cb;border-radius:18px;padding:8px 18px;box-shadow:0 18px 40px #3b2a1512}
-.painel div{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;font-size:15.5px}
-.painel div+div{border-top:1px solid #ece7dc}
-.painel small{display:block;color:#6b655a;font-size:13.5px;font-weight:500}
-.painel b{font-weight:700}
-.st{font-size:13.5px;font-weight:700;padding:6px 11px;border-radius:9px;background:#ece7dc;white-space:nowrap}
-.st.up{background:#17150f;color:#fff}.st.no{background:#ffd9c2;color:#7d2c00}
-/* crachás */
-.cr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px;margin-top:44px}
-.cr article{background:var(--s);border:1px solid var(--l);border-radius:16px;padding:32px 14px 18px;position:relative;text-align:center}
-.cr article::before{content:"";position:absolute;left:50%;top:-26px;width:16px;height:38px;margin-left:-8px;background:var(--lj)}
-.cr article::after{content:"";position:absolute;left:50%;top:9px;width:42px;height:9px;margin-left:-21px;border-radius:9px;background:#08090a;border:1px solid var(--l)}
-.cr svg{width:62px;height:62px;padding:15px;border-radius:14px;background:var(--s2);color:var(--lj);margin:4px auto 12px;display:block}
-.cr h3{font-size:17px}
-.cr p{font-size:14.5px;line-height:1.42;color:var(--t2);margin:7px 0 0}
-.chefe{display:grid;gap:14px;background:var(--lj);color:var(--pr);border-radius:20px;padding:26px 22px;margin-top:30px}
-.chefe p{margin:0;font-size:16.5px;max-width:62ch}
-.chefe h3{font-size:25px}
-/* quem fez */
-.eu2{display:grid;gap:28px;align-items:center}
-.eu2 img{height:auto;border-radius:20px;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;width:100%;max-width:380px}
-.eu2 li{margin-bottom:11px}
-.eu2 ul{padding-left:20px;margin:18px 0 0}
-/* preço */
-.pr{display:grid;gap:30px;align-items:center}
-.cx{background:var(--s);border:1px solid var(--l);border-radius:24px;padding:28px 22px}
-.cx .bt{max-width:none}
-.v{font-size:clamp(66px,17vw,92px);font-weight:800;letter-spacing:-.05em;line-height:1;margin:6px 0 10px;font-variant-numeric:tabular-nums}
-.v small{font-size:26px;letter-spacing:0;vertical-align:.95em;margin-right:6px}
-.tem{list-style:none;padding:0;margin:20px 0 0}
-.tem li{padding:12px 0;border-bottom:1px solid var(--l);color:var(--t2)}
-.tem b{color:var(--t)}
-details{border-bottom:1px solid #d8d1c3}
-summary{cursor:pointer;font-weight:700;font-size:17.5px;padding:18px 34px 18px 0;list-style:none;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:26px;font-weight:500}
-details[open] summary::after{content:"–"}
-details p{color:#4d483f;max-width:68ch;margin:0 0 20px}
-.fim{margin:40px auto 0}
-footer{padding-block:34px 110px;color:var(--t2);font-size:14px;text-align:center}
-.fixo{position:fixed;inset:auto 0 0;z-index:9;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#0f1012f2;border-top:1px solid var(--l);display:none;gap:12px;align-items:center;justify-content:space-between;font-size:14px;color:var(--t2)}
-.fixo.on{display:flex}
-.fixo b{display:block;color:var(--t);font-size:18px;line-height:1.2}
-.fixo a{background:var(--lj);color:var(--pr);font-weight:800;font-size:16px;text-decoration:none;padding:14px 18px;border-radius:12px;white-space:nowrap}
-@media(min-width:640px){.cr{grid-template-columns:repeat(3,minmax(0,1fr))}.eu2{grid-template-columns:300px 1fr}.chefe{padding:32px}}
-@media(min-width:900px){.topo{grid-template-columns:1.1fr .9fr}.tr article{grid-template-columns:1fr 1.05fr;gap:56px}.cr{grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 16px}.pr{grid-template-columns:1fr 1fr;gap:60px}.chefe{grid-template-columns:260px 1fr;align-items:center}.fixo.on{display:none}footer{padding-bottom:40px}}
-@media(prefers-reduced-motion:no-preference){.anda>*{animation:sobe .5s both;animation-delay:calc(var(--i)*.55s)}@keyframes sobe{from{opacity:0;transform:translateY(10px)}}}
+:root{color-scheme:dark;--bg:#0b0a09;--cd:#171513;--ln:#2c2824;--tx:#f7f3ec;--tx2:#b3aba0;--lj:#ff7a2b;--lj2:#ffb27d;
+--cx:#fff;--l:#e2d8c5;--t:#17130f;--t2:#5a5143;--bg2:#f5eddf;--ok:#1d6b41}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg) linear-gradient(#ffffff07 1px,transparent 1px) 0 0/56px 56px;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:56px 56px;color:var(--tx);font:500 17px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block;height:auto}
+section{padding:clamp(60px,8vw,104px) max(4.5vw,18px)}.w{max-width:1060px;margin:auto}.est{max-width:760px}.c{display:grid;justify-items:center;text-align:center}
+h1,h2,h3{margin:0;text-wrap:balance}h1{font-weight:800;font-size:clamp(33px,8.4vw,58px);line-height:1.05;letter-spacing:-.045em;max-width:18em}h1 em{white-space:nowrap}
+h2{font-weight:800;font-size:clamp(29px,6.4vw,46px);line-height:1.08;letter-spacing:-.04em}h3{font-weight:800;font-size:20px;line-height:1.22;letter-spacing:-.02em}
+em{font-style:normal;color:var(--lj);background:linear-gradient(95deg,var(--lj),var(--lj2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+p{margin:0 0 14px}.sub{color:var(--tx2);font-size:clamp(16px,2.2vw,19px);line-height:1.5;margin:14px 0 0;max-width:42em}.nb{white-space:nowrap}
+.cab{display:grid;justify-items:center;text-align:center;margin-bottom:clamp(28px,4vw,46px)}.cab h2{max-width:17em}
+.et{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ln);background:#ffffff0a;border-radius:99px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--tx2);margin-bottom:16px}.et::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lj)}
+.alt{background:#f7f2ea;color:var(--t);border-radius:clamp(26px,4vw,44px);margin-inline:clamp(6px,1.2vw,14px);--tx2:#5d554a;--ln:#ddd3c4;--cd:#fff}.alt+.alt{margin-top:12px}.alt .et{background:#fff}
+.alt em{color:inherit;-webkit-text-fill-color:currentColor;background:linear-gradient(transparent 62%,#ff9a5c 62%,#ff9a5c 93%,transparent 93%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bt{display:block;width:100%;max-width:400px;text-align:center;background:linear-gradient(#ff8c45,#ff6f1c);color:#1a0d03;font-weight:800;font-size:18px;line-height:1.25;text-decoration:none;padding:18px 24px;border-radius:99px;box-shadow:0 14px 44px #ff7a2b4d}.bt:hover{filter:brightness(1.08)}.bt:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--lj2);outline-offset:3px}.alt :focus-visible{outline-color:#b3480c}
+.mini{font-size:14px;line-height:1.5;color:var(--tx2);margin:12px 0 0}.nota{font-size:13.5px;color:var(--tx2);margin:24px auto 0;max-width:52em;text-align:center}
+.prog{position:fixed;z-index:12;top:0;left:0;height:3px;width:100%;background:var(--lj);transform-origin:0 0;transform:scaleX(0)}
+header{position:sticky;top:0;z-index:11;display:flex;justify-content:space-between;align-items:center;height:58px;padding:0 max(4.5vw,18px);background:#0b0a09e8;border-bottom:1px solid #ffffff14}
+.logo{display:flex;align-items:center;gap:8px;color:var(--tx);text-decoration:none;font-weight:900;font-size:16.5px;letter-spacing:-.03em}.logo b{color:var(--lj);font-weight:900}.logo i{width:30px;height:30px;border-radius:8px;background:#ff7a2b url(diretor.webp) 50% 24%/265%}
+.hb{color:var(--tx);font-size:14px;font-weight:700;text-decoration:none;padding:10px 0 10px 12px}
+.hero{padding-top:clamp(30px,5vw,64px);background:radial-gradient(60% 46% at 50% 24%,#ff7a2b33,transparent)}
+.vsl{position:relative;width:min(100%,330px);margin:26px 0 24px;border-radius:26px;overflow:hidden;border:1px solid #ff7a2b66;box-shadow:0 0 90px #ff7a2b38;background:#000;aspect-ratio:9/16}.vsl video{width:100%;height:100%;object-fit:cover}
+.vsl button{position:absolute;inset:0;width:100%;border:0;background:none;color:#fff;font:800 16px Montserrat,sans-serif;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:26px}.vsl svg{width:78px;height:78px;padding:18px 16px 18px 20px;border-radius:50%;background:var(--lj);color:#1a0d03;box-shadow:0 0 0 12px #ff7a2b3d}.vsl.on button{display:none}
+.duo{display:grid;gap:28px;align-items:center}
+.chave{display:inline-flex;background:#e7dfd2;border-radius:99px;padding:4px;margin-bottom:20px}.chave button{border:0;background:none;font:700 15px Montserrat,sans-serif;color:var(--t2);padding:12px 18px;border-radius:99px;cursor:pointer}.chave button[aria-pressed=true]{background:#17130f;color:#ff9a5c}
+.ck,.xx{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}.ck li,.xx li{position:relative;padding-left:34px;line-height:1.42}.ck li::before,.xx li::before{content:"";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--lj) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6.500 11.500l3 3 6-6.500' fill='none' stroke='%231a0d03' stroke-width='2.400' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.xx li::before{background:#e9e1d5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M7.500 7.500l7 7m0-7l-7 7' stroke='%23766c5e' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.jan{background:#141210;color:#f7f3ec;border:1px solid #302b26;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px #0003;align-self:stretch}.bar{display:flex;align-items:center;gap:7px;padding:13px 16px;background:#211e1b;font-size:13px;font-weight:700;color:#b3aba0}.bar i{width:10px;height:10px;border-radius:50%;background:#4a443d}.bar span{margin-left:8px}.bar u{margin-left:auto;text-decoration:none;color:var(--lj)}
+.msgs{padding:18px 16px;display:grid;gap:12px;align-content:start;min-height:330px}.msgs p{margin:0;padding:11px 14px;border-radius:16px 16px 16px 5px;background:#2a2622;max-width:88%;justify-self:start;font-size:15.5px;line-height:1.42}.msgs .eu2{background:var(--lj);color:#1a0d03;font-weight:700;border-radius:16px 16px 5px 16px;justify-self:end}.msgs #cR{display:grid;gap:12px}.msgs mark{background:#ffd9c2;color:#6b2503;border-radius:4px;padding:0 3px}.msgs small{font-size:13.5px;color:#b3aba0;font-weight:600}.msgs .ls{display:grid;gap:8px;max-width:100%;width:100%}.msgs .ls span{display:flex;justify-content:space-between;gap:12px;font-weight:700}.msgs .ls span i{font-style:normal;color:#ff9a5c}
+.dir>div:first-child{align-self:start}.liga{width:128px;height:66px;border-radius:99px;border:0;background:#39342f;box-shadow:inset 0 4px 12px #0009;position:relative;cursor:pointer;transition:background .3s}.liga i{position:absolute;left:7px;top:7px;width:52px;height:52px;border-radius:50%;background:linear-gradient(#8a8278,#5d564e);box-shadow:0 5px 10px #0008;transition:transform .3s,background .3s}.liga[aria-pressed=true]{background:var(--lj)}.liga[aria-pressed=true] i{transform:translateX(62px);background:linear-gradient(#fff,#f1d9c8)}.lg{font-weight:700;margin:12px 0 22px}
+.pas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px}.pas button{border:0;border-top:3px solid #3c3631;background:none;color:var(--tx2);font:700 13px/1.25 Montserrat,sans-serif;text-align:left;padding:10px 0 12px;cursor:pointer}.pas button[aria-pressed=true]{border-color:var(--lj);color:var(--tx)}
+.tm{display:grid;gap:18px}.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.gr button{border:1px solid var(--ln);background:var(--cd);color:var(--tx);border-radius:14px;padding:0 4px 10px;font:700 12.5px/1.2 Montserrat,sans-serif;cursor:pointer;overflow:hidden;letter-spacing:-.02em}.gr button i{display:block;height:54px;margin:0 0 7px;background-repeat:no-repeat;background-position:50% 22%;background-size:138px auto}.gr button[aria-pressed=true]{border-color:var(--lj);background:#3a1d0c;box-shadow:0 0 0 1px var(--lj)}
+.q{background:#f3e6d3;color:var(--t);border-radius:22px;overflow:hidden}.pede{display:flex;justify-content:flex-end;padding:12px 12px 0}.palco{height:318px;display:grid;grid-template-rows:auto minmax(0,1fr)}.pede p{margin:0;background:#fff;border-radius:16px 16px 4px 16px;padding:9px 13px;font-size:15px;line-height:1.3;font-weight:700;max-width:292px}.pede small{display:block;font-size:12px;color:#6a5d49}
+.cena{display:grid;grid-template-columns:39.5% 1fr;padding:10px 12px 0 0}.ator{position:relative}.ator img{position:absolute;left:-15px;bottom:-8px;width:192px;max-width:none}.obra{position:relative;background:#fff;color:var(--t);border-radius:14px 14px 0 0;overflow:hidden;font-size:13px;line-height:1.35}
+.fez{background:#17130f;color:#fff;padding:12px 14px 14px;min-height:80px;position:relative}.fez b{display:flex;font-size:14px;color:#ff9a5c}.fez b i{margin-left:auto;font-style:normal;color:#fff;font-size:13px}.fez p{margin:3px 0 0;font-size:15px;line-height:1.35;font-weight:600}
+.fl{list-style:none;margin:0;padding:0;display:grid;gap:10px}.fl li{background:#fff;border:2px solid transparent;border-radius:20px;padding:14px 16px 14px 122px;position:relative;min-height:96px;display:grid;align-content:center;overflow:hidden;transition:border-color .3s}.fl li.on{border-color:var(--lj)}.fl img{position:absolute;left:-12px;bottom:-10px;width:122px;max-width:none}.fl b{font-size:18px;letter-spacing:-.02em}.fl span{color:var(--t2);font-size:15.5px;line-height:1.4}.fl .vc{background:#17130f;color:#fff}.fl .vc span{color:#c9c0b4}.fl strong{position:absolute;left:22px;top:50%;transform:translateY(-50%);background:var(--lj);color:#1a0d03;border-radius:14px 14px 4px 14px;padding:9px 13px}
+.fita{overflow:hidden;padding:20px 0}.fita div{display:flex;width:max-content;gap:44px;font-weight:700;color:var(--tx2)}.fita span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lj);margin-right:44px;vertical-align:2px}
+.tr,.dois{display:grid;gap:12px}.cd{background:var(--cd);border:1px solid var(--ln);border-radius:22px;padding:22px 20px;overflow:hidden}.cd p{margin:8px 0 0;color:var(--tx2);line-height:1.48}.cd small{display:block;font-size:14px;font-weight:800;color:var(--lj);margin-bottom:12px}.alt .cd small{color:#b3480c}.cd.rb img{width:176px;margin:-4px 0 14px -22px}.pt{background:#17130f;color:#fff;border-color:#17130f}.lj{background:var(--lj);color:#1a0d03;border-color:var(--lj)}.lj p{color:#3b1a05;font-weight:600}
+.cta{background:var(--cd);border:1px solid #ff7a2b55;border-radius:22px;padding:10px 20px 20px;box-shadow:0 0 70px #ff7a2b1f}.cta p{display:flex;justify-content:space-between;gap:14px;margin:0;padding:17px 0;border-bottom:1px solid var(--ln);font-weight:600}.cta b{white-space:nowrap;font-weight:800}.cta small{display:block;margin-top:14px;font-size:14px;color:var(--tx2);line-height:1.45}.duo .bt{margin-top:24px}.sp{padding-top:0}
+.nm{display:grid;grid-template-columns:1fr 1fr;gap:26px 16px;margin-top:52px}.nm p{margin:0;color:var(--tx2);font-size:15px;line-height:1.35}.nm b{display:block;font-size:52px;line-height:1;font-weight:800;letter-spacing:-.05em;color:var(--tx);margin-bottom:6px}
+#oferta{background:radial-gradient(56% 40% at 50% 52%,#ff7a2b33,transparent)}.cx.cx{background:#171513;border:1px solid #ff7a2b99;border-radius:28px;padding:28px 20px;max-width:560px;margin:auto;box-shadow:0 0 90px #ff7a2b33;text-align:left}.cx h3{text-align:center;font-size:23px}.cx .ck li{font-size:16px;color:#cfc7bb}.cx .ck b{color:var(--tx)}.cx .ck .bo{background:#4a240d;color:#ffb27d;font-size:12.5px;border-radius:6px;padding:2px 7px}
+.val{display:flex;justify-content:center;align-items:flex-start;gap:6px;font-weight:800;font-size:92px;line-height:.95;letter-spacing:-.06em;margin:30px 0 4px}.val i{font-style:normal;font-size:24px;letter-spacing:0;margin-top:10px}.val small{align-self:flex-end;font-size:16px;letter-spacing:0;color:var(--tx2);margin:0 0 10px 6px}.cx .mini{text-align:center;margin-top:6px}.cx .bt{margin:20px auto 18px}.antes{background:#241f1b;border-radius:14px;padding:13px 15px;font-size:14px;line-height:1.5;color:#cfc7bb}.antes b{color:var(--tx)}
+.gar{display:grid;gap:18px;justify-items:center;text-align:center;border:1px solid var(--ln);background:var(--cd);border-radius:24px;padding:28px 20px;margin-top:40px}.gar p{color:var(--tx2);margin:8px 0 0}.selo{width:124px;height:124px;border-radius:50%;background:var(--lj);color:#1a0d03;display:grid;place-content:center;text-align:center;font-weight:800;line-height:1;outline:2px dashed #1a0d03;outline-offset:-10px}.selo b{font-size:58px;letter-spacing:-.05em;line-height:.9}
+.eu img{border-radius:24px;width:100%}.eu p{margin-top:0}.eu h2{margin-bottom:16px}
+details{border-bottom:1px solid var(--ln)}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:19px 0;font-weight:700;line-height:1.35}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--lj);font-size:24px;line-height:1}details[open] summary::after{content:"–"}details p{color:var(--tx2);padding-right:28px}
+.fim{background:radial-gradient(60% 60% at 50% 60%,#ff7a2b33,transparent)}.fim .bt{margin-top:26px}.fim img{margin-bottom:20px;background:radial-gradient(50% 46% at 50% 60%,#ffd9bd66,transparent)}
+footer{padding:28px 18px 104px;text-align:center;font-size:13px;line-height:1.6;color:var(--tx2)}
+.fixo{position:fixed;inset:auto 0 0;z-index:10;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:#171513;border-top:1px solid #3a342e;display:none;gap:12px;align-items:center;justify-content:space-between;font-size:13px;line-height:1.3;color:var(--tx2)}.fixo.on{display:flex}.fixo b{display:block;color:var(--tx);font-size:16px}.fixo a{background:var(--lj);color:#1a0d03;font-weight:800;font-size:16px;text-decoration:none;padding:14px 18px;border-radius:99px;white-space:nowrap}
+@media(min-width:800px){.duo{grid-template-columns:1fr 1fr;gap:56px}.tr{grid-template-columns:repeat(3,1fr)}.dois{grid-template-columns:1fr 1fr}.nm{grid-template-columns:repeat(4,1fr)}.tm{grid-template-columns:1fr 1.02fr;gap:26px;align-items:stretch}.gr button i{height:70px;background-size:170px auto}.q{display:grid;grid-template-rows:1fr auto}.palco{height:auto;min-height:430px}.ator img{width:270px;left:-14px}.pede p{font-size:17px;max-width:360px}.obra{font-size:15.5px}.fl{grid-template-columns:repeat(4,1fr)}.fl li{padding:146px 18px 20px;align-content:start}.fl img{left:-6px;bottom:auto;top:10px;width:150px}.fl strong{left:18px;top:52px;transform:none;font-size:22px}.gar{grid-template-columns:auto 1fr;text-align:left;padding:32px 40px;gap:36px}.cx.cx{padding:38px 40px}.eu{grid-template-columns:.8fr 1fr}.vsl{width:350px}footer{padding-bottom:36px}.fixo.on{display:none}}
+@media(prefers-reduced-motion:no-preference){.fita div{animation:fita 34s linear infinite}@keyframes fita{to{transform:translateX(calc(-50% - 22px))}}.entra .pede p,.entra .ator img,.entra .obra,.troca>*{animation:sobe .4s both}.entra .obra{animation-delay:.15s}@keyframes sobe{from{opacity:0;transform:translateY(14px)}}.obra .car img{animation:passa 6s 1.2s infinite}@keyframes passa{0%,22%{transform:none}34%,60%{transform:translateX(calc(-100% - 4px))}72%,94%{transform:translateX(calc(-200% - 8px))}100%{transform:none}}}
+@media(max-width:350px){.palco{height:348px}}@media(max-width:799px){section{padding-block:52px}}
+.pl{display:grid;gap:8px 24px;margin-top:28px;background:#17130f;color:#fff;border-radius:22px;padding:22px 22px}.pl b{font-size:44px;font-weight:800;line-height:1;letter-spacing:-.05em;color:#ff9a5c;white-space:nowrap}.pl p{margin:0;line-height:1.45}@media(min-width:800px){.pl{grid-template-columns:auto 1fr;align-items:center;padding:26px 32px}.pl b{font-size:56px}}
+/* letra e acabamento da v3.1 */
+body{font-family:Geist,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400}
+h1,h2,h3{font-weight:600}h1{font-size:clamp(39px,10.4vw,68px);line-height:1.01;letter-spacing:-.052em}h2{font-size:clamp(33px,7.4vw,52px);line-height:1.03;letter-spacing:-.048em}h3{letter-spacing:-.025em}
+b,strong{font-weight:600}.bt,.fixo a,.val,.nm b,.pl b,.cta b{font-weight:600}.logo,.logo b{font-weight:700}.hb,.lg,summary,.fita div{font-weight:500}.val{letter-spacing:-.07em}
+.et,.cd small,.msgs small,.bar{font-family:"Geist Mono",ui-monospace,Menlo,monospace;font-weight:500;letter-spacing:.02em}.et{text-transform:uppercase;font-size:11.5px;letter-spacing:.09em}.cd small{font-size:13px}.bar{font-size:12px}
+.chave button,.pas button,.gr button,.vsl button{font-family:inherit;font-weight:500}.msgs .eu2,.pede p,.fez p,.lj p,.msgs .ls span{font-weight:500}
+/* botão com espessura e um reflexo passando */
+.bt,.fixo a{position:relative;overflow:hidden;background:linear-gradient(#ff9a57,#ff7a2b 46%,#ff6512);box-shadow:inset 0 1.5px 0 #ffd3b3,inset 0 -2px 3px #c43e0055,0 6px 0 #a83a05,0 22px 46px #ff7a2b55;transition:transform .12s,box-shadow .12s}
+.bt:active,.fixo a:active{transform:translateY(5px);box-shadow:inset 0 1.5px 0 #ffd3b3,0 1px 0 #a83a05,0 8px 20px #ff7a2b44}.fixo a{box-shadow:inset 0 1.5px 0 #ffd3b3,0 4px 0 #a83a05}
+/* peças 3D: a foto fica embaixo e o objeto vivo entra por cima */
+.peca{position:relative;display:block;width:var(--w,200px);aspect-ratio:var(--r,1);margin:var(--m,0 auto 6px)}.peca img,.peca canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain}.peca canvas{cursor:grab;touch-action:pan-y;opacity:0}.peca canvas.viva{opacity:1}.peca:has(.viva) img{visibility:hidden}
+.peca::after{content:"";position:absolute;z-index:-1;left:16%;right:16%;bottom:3%;height:9%;border-radius:50%;background:#000;opacity:.34;filter:blur(12px)}.alt .peca::after{opacity:.2}.cab,.cd,.gar,.cx{isolation:isolate}
+.cd .peca{--m:-8px auto 8px -14px}
+/* a chave que liga a equipe */
+.liga.liga{--w:min(100%,300px);display:block;width:var(--w);height:auto;aspect-ratio:10/7;margin:-18px 0 -8px -14px;background:none;box-shadow:none;border-radius:40px}.liga .peca{width:100%;aspect-ratio:auto;height:100%;margin:0}.liga .peca canvas{cursor:pointer}.liga .l1,.liga[aria-pressed=true] .l0{opacity:0}.liga[aria-pressed=true] .l1{opacity:1}.liga .peca::before{content:"";position:absolute;inset:8% 4%;border-radius:50%;background:radial-gradient(#ff7a2b,transparent 68%);opacity:0;transition:opacity .5s}.liga[aria-pressed=true] .peca::before{opacity:.5}
+.lg{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:18px}.lg::before{content:"";width:9px;height:9px;border-radius:50%;background:#6a6158;transition:.3s}.dir.on .lg::before{background:var(--lj);box-shadow:0 0 0 5px #ff7a2b33,0 0 18px #ff7a2b}
+.luzes{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-bottom:24px}.luzes i{aspect-ratio:.78;border-radius:7px;background-color:#191613;background-repeat:no-repeat;background-position:50% 24%;background-size:225% auto;box-shadow:inset 0 0 0 1px #2c2824;filter:grayscale(1) brightness(.62);transition:filter .28s calc(var(--n)*70ms),transform .5s calc(var(--n)*70ms) cubic-bezier(.2,2.2,.4,1),box-shadow .3s calc(var(--n)*70ms)}.dir.on .luzes i{filter:none;transform:translateY(-3px);box-shadow:inset 0 0 0 1px #ff7a2b99,0 6px 16px #ff7a2b3d}
+.dir .jan{transform:perspective(1100px) rotateY(-13deg) rotateX(5deg) scale(.96);filter:brightness(.74) saturate(.6);transition:transform .9s cubic-bezier(.2,1.2,.3,1),filter .5s,box-shadow .6s}.dir.on .jan{transform:none;filter:none;border-color:#ff7a2b77;box-shadow:0 0 90px #ff7a2b40,0 30px 60px #0008}
+/* vídeo do topo */
+.vsl{box-shadow:0 0 0 1px #ff7a2b55,0 0 0 9px #ffffff0a,0 0 110px #ff7a2b52,0 40px 80px #000a}.vsl button{place-content:end center;padding-bottom:30px;gap:16px;background:linear-gradient(transparent 52%,#000000b8)}.vsl svg{width:82px;height:82px;background:linear-gradient(#ff9a57,#ff6512);box-shadow:inset 0 2px 0 #ffd3b3,0 6px 0 #a83a05,0 0 0 12px #ff7a2b33,0 16px 40px #000a}
+/* os 12: a obra ocupa o cartão e o especialista aparece por trás dela */
+.q{background:#efe2cd;display:grid;grid-template-rows:1fr auto}.palco{height:auto;display:grid;grid-template-rows:106px 304px}.pede{position:relative;display:block;padding:0}.pede p{position:absolute;right:12px;top:11px;max-width:none;width:calc(100% - 138px);line-height:1.24;font-size:14px;border-radius:16px 16px 16px 4px;box-shadow:0 8px 20px #6b4a1e22}.pede small{font-size:11.5px;font-weight:500}.ator{position:absolute;left:-10px;top:8px;width:138px;height:auto}.ator img{position:static;width:100%}
+.obra{position:relative;margin:0 10px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 -10px 26px #4a2d0a2e;container-type:size;font-size:14px;line-height:1.35}.obra>*{position:absolute;inset:0}.obra p,.obra ul,.obra ol,.obra figure{margin:0;padding:0;list-style:none}.obra mark{background:#ffd9c2;color:inherit;border-radius:4px;padding:0 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}.fez{margin-top:10px;font-weight:400}
+.o-ed{background:radial-gradient(70% 70% at 62% 40%,#ff8a42,#8f2f05 70%,#4a1702);display:flex;justify-content:center;align-items:center;gap:5cqw;perspective:900px}.o-ed figure{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px #0008;background:#000}.o-ed img,.o-ed video{width:100%;height:100%;object-fit:cover;display:block}.o-ed .an3{height:56cqh;aspect-ratio:3/4;transform:rotateY(24deg) rotateZ(-3deg);filter:saturate(.75)}.o-ed .de3{height:91cqh;aspect-ratio:9/16;transform:rotateY(-9deg);box-shadow:0 0 0 3px #17130f,0 24px 50px #000a}.o-ed figcaption{position:absolute;left:7px;top:7px;background:#17130fd9;color:#fff;font-size:11.5px;padding:3px 9px;border-radius:99px}.o-ed .de3 figcaption{background:#ff7a2b;color:#1a0d03;font-weight:600}
+.o-cr{background:radial-gradient(80% 80% at 50% 30%,#ffe9d8,#f7b69e);perspective:900px}.o-cr img{position:absolute;left:50%;top:50%;height:84cqh;width:auto;border-radius:12px;box-shadow:0 16px 34px #7a2a1244;transform:translate(-50%,-50%) translateX(calc(var(--n)*27cqw)) rotateY(calc(var(--n)*-26deg)) scale(calc(1 - max(var(--n),-1*var(--n))*.13));z-index:calc(5 - max(var(--n),-1*var(--n)))}
+.o-an{background:#1f9e8f}.o-an video{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.o-tr{background:linear-gradient(150deg,#101a33,#1d2f63);display:grid;grid-template-columns:auto 1fr;gap:12px;padding:12px;align-items:center;perspective:900px}.ad{height:calc(100cqh - 24px);aspect-ratio:.6;background:#fff;border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;transform:rotateY(9deg);box-shadow:0 18px 40px #0007}.ad>span{display:grid;grid-template-columns:24px 1fr;column-gap:7px;align-items:center;padding:7px 9px;font-weight:600;font-size:12.5px;line-height:1.1}.ad>span i{grid-row:span 2;width:24px;height:24px;border-radius:50%;background:#1b6b60}.ad small{font-weight:400;font-size:10.5px;color:#6d6d6d}.ad img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}.ad>b{padding:8px 9px 0;font-size:13px;line-height:1.15}.ad u{margin:7px 9px 9px;text-align:center;text-decoration:none;background:#e7ebf5;border-radius:8px;padding:6px;font-weight:600;font-size:12px}
+.nu{display:grid;gap:8px;color:#d4dcf3}.nu p{background:#ffffff14;border:1px solid #ffffff1f;border-radius:12px;padding:9px 10px;font-size:12.5px;line-height:1.25}.nu small{display:block;font-size:11px;color:#a9b6dd}.nu b{display:block;font-size:clamp(18px,7cqw,30px);line-height:1.1;letter-spacing:-.04em;color:#fff}.nu .ok{background:#ff7a2b;border-color:#ff7a2b;color:#2a1000}.nu .ok b,.nu .ok small{color:#1a0d03}
+.o-wb{background:radial-gradient(80% 80% at 60% 20%,#ffd9c7,#ef8f74);perspective:1000px;display:grid;place-items:center}.tela{width:90cqw;height:88cqh;border-radius:12px;overflow:hidden;background:#fff;display:grid;grid-template-rows:26px 1fr;transform:rotateX(7deg) rotateY(-9deg) rotateZ(1deg);box-shadow:0 26px 46px #5a1c0a66,0 0 0 1px #0002}.nav{display:flex;align-items:center;gap:5px;padding:0 10px;background:#ece7e0}.nav i{width:8px;height:8px;border-radius:50%;background:#c9c0b4}.nav span{flex:1;height:12px;margin-left:8px;border-radius:99px;background:#fff}.rola{overflow:hidden;position:relative}.rola img{width:100%;height:auto;max-width:none}.es{background:radial-gradient(80% 80% at 60% 20%,#3d3a6b,#14122b)}
+.o-ro{background:#14110e;color:#fff;padding:16px;display:grid;align-content:space-between;gap:12px}.o-ro>p{font-size:clamp(22px,8.2cqw,36px);line-height:1.08;letter-spacing:-.04em;font-weight:600}.o-ro mark{background:none;color:#ff9a5c;padding:0}.o-ro ol{display:grid;gap:7px;counter-reset:a}.o-ro li{background:#241f1a;border-left:3px solid #ff7a2b;border-radius:4px 10px 10px 4px;padding:8px 11px;font-size:13.5px;line-height:1.3;color:#d8cfc3}.o-ro li b{display:block;font-family:"Geist Mono",monospace;font-weight:500;font-size:11.5px;color:#ff9a5c}
+.o-zp{background:#e9e0d3 radial-gradient(#d8ccba 1.2px,transparent 1.3px) 0 0/14px 14px;padding:14px 12px;display:grid;gap:8px;align-content:center}.o-zp p{background:#fff;border-radius:4px 16px 16px 16px;padding:10px 13px;font-size:clamp(14.5px,4.6cqw,19px);line-height:1.32;max-width:88%;justify-self:start;box-shadow:0 2px 5px #0001}.o-zp .r{justify-self:end;background:#c9f2c7;border-radius:16px 16px 4px 16px}.o-zp small{justify-self:center;background:#17130f;color:#fff;border-radius:99px;padding:5px 13px;font-size:12px}
+.o-of{background:radial-gradient(80% 80% at 50% 20%,#24453f,#0a1a18);perspective:900px;display:grid;place-items:center}.card{position:relative;width:86cqw;max-width:420px;aspect-ratio:1.5;border-radius:20px;padding:6cqw;color:#fff;background:linear-gradient(115deg,transparent 38%,#ffffff3d 48%,transparent 58%) 0 0/250% 100%,linear-gradient(140deg,#2cc0ad,#11665b);box-shadow:inset 0 1.5px 0 #ffffff88,0 8px 0 #0b3f38,0 34px 50px #000a;display:grid;align-content:space-between;transform:rotateY(-16deg) rotateX(11deg)}.card span{font-size:15px;line-height:1.05;opacity:.95}.card span b{display:block;font-size:clamp(24px,8.6cqw,38px);letter-spacing:-.045em}.card>i{position:absolute;right:6cqw;top:6cqw;width:44px;height:34px;border-radius:8px;background:linear-gradient(135deg,#ffe0a6,#d99a3b);box-shadow:inset 0 0 0 1px #0002}.card p{font-size:14px;line-height:1.3;max-width:20em}.card div{display:flex;align-items:flex-end;gap:10px}.card div b{font-size:clamp(34px,12.4cqw,54px);line-height:.9;letter-spacing:-.06em}.card small{font-size:12.5px;line-height:1.25}
+.o-em{background:#fff;padding:0 16px;color:#2a241c;font-size:clamp(14.5px,4.5cqw,18px);line-height:1.42;display:grid;align-content:start;gap:9px}.o-em header{all:unset;display:block;margin:0 -16px 4px;padding:12px 16px;background:#17130f;color:#fff;font-weight:600;font-size:clamp(16px,5.4cqw,22px);letter-spacing:-.025em}.o-em header span{display:block;font:500 11px/1.6 "Geist Mono",monospace;color:#ff9a5c;letter-spacing:.04em}
+.o-cl{background:linear-gradient(160deg,#fff7ec,#f9e2c9);padding:12px;display:grid;align-content:space-between;gap:10px}.o-cl ul{display:grid;gap:7px}.o-cl li{display:grid;grid-template-columns:32px 1fr auto;gap:9px;align-items:center;background:#fff;border-radius:12px;padding:8px 10px;box-shadow:0 4px 12px #6b4a1e17;font-size:14px}.o-cl li i{font-style:normal;font-weight:600;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#1d2f63;color:#fff}.o-cl li b{white-space:nowrap}.o-cl li span{font-size:11.5px;font-weight:500;border-radius:99px;padding:4px 8px;white-space:nowrap}.q1{background:#ffe0cc;color:#8a2f00}.q2{background:#fbd9d4;color:#8f1d10}.q3{background:#d9f0dc;color:#17522f}.o-cl>p{background:#c9f2c7;border-radius:16px 16px 4px 16px;padding:11px 13px;font-size:clamp(14px,4.3cqw,18px);line-height:1.32}
+.o-id{background:#17130f;color:#fff;padding:14px;display:grid;gap:8px;align-content:center;perspective:900px}.o-id p{background:#fff;color:#17130f;border-radius:14px;padding:12px 14px;font-weight:600;font-size:clamp(15.5px,5cqw,22px);line-height:1.16;letter-spacing:-.03em;box-shadow:0 10px 24px #0006}.o-id p:nth-of-type(2){background:#ff7a2b}.o-id p:nth-of-type(3){background:#f6ead8}.o-id small{font:500 11.5px "Geist Mono",monospace;color:#ff9a5c}
+@media(max-width:350px){.palco{height:auto;grid-template-rows:104px 304px}.pede p{font-size:13.5px}.o-cl li span{font-size:10.5px;padding:3px 6px}.o-cl li{font-size:13px}}
+@media(min-width:800px){.palco{min-height:0;grid-template-rows:138px minmax(340px,1fr)}.ator{width:200px;left:-10px}.ator img{width:100%;left:0}.pede p{left:186px;right:22px;top:26px;width:auto;max-width:none;font-size:17px}.obra{margin:0 18px}.liga.liga{margin-left:-24px}.luzes{gap:6px}.gar{gap:44px;padding:26px 44px 26px 26px}.gar .peca{--m:0}.o-tr{gap:22px;padding:20px}.nu p{padding:13px 15px;font-size:14px}.ad{height:calc(100cqh - 40px)}}
+.cx .peca{--m:-128px auto 2px}#oferta .cab{margin-bottom:112px}
+.gar{background:radial-gradient(60% 90% at 14% 50%,#ff7a2b2e,transparent),var(--cd);border-color:#ff7a2b55}
+@media(prefers-reduced-motion:no-preference){.bt::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,#ffffff66 50%,transparent 60%) 130% 0/260% 100% no-repeat;animation:brilho 4.5s infinite}@keyframes brilho{0%,55%{background-position:130% 0}85%,100%{background-position:-40% 0}}
+.vsl svg{animation:pulsa 2.4s infinite}@keyframes pulsa{50%{transform:scale(1.07)}}.rola img{animation:desce 9s 1s ease-in-out infinite alternate}@keyframes desce{0%,10%{transform:none}90%,100%{transform:translateY(var(--ate,-52%))}}.card{animation:gira 6s ease-in-out infinite alternate}@keyframes gira{from{transform:rotateY(-18deg) rotateX(11deg);background-position:100% 0,0 0}to{transform:rotateY(14deg) rotateX(6deg);background-position:-60% 0,0 0}}.o-cr img{animation:none}
+@supports(animation-timeline:view()){.cd,.jan:not(.dir .jan),.q,.cta,.pl,.fl li,.gar,.cab h2{animation:entra3d linear both;animation-timeline:view();animation-range:entry 0% entry 70%;transform-origin:50% 100%}@keyframes entra3d{from{opacity:.25;transform:perspective(1000px) rotateX(-24deg) translateY(44px) scale(.95)}to{opacity:1;transform:none}}}}
+.es .rola img{width:168%;animation:passeia 10s .2s ease-in-out infinite}@keyframes passeia{0%,12%,100%{transform:none}38%,55%{transform:translate(-38%,-16%)}78%,88%{transform:translate(-14%,-34%)}}
+main,section,footer{overflow-x:clip}
+@media(prefers-reduced-motion:no-preference){.palco{perspective:1000px}.entra .pede p,.entra .ator img{animation:sobe2 .35s both}.entra .obra{animation:vira3 .6s cubic-bezier(.2,.85,.3,1.15) both;animation-delay:0s}@keyframes sobe2{from{opacity:.3;transform:translateY(10px)}}@keyframes vira3{from{opacity:.55;transform:rotateY(-38deg) scale(.92)}}}
+.cab{grid-template-columns:minmax(0,1fr)}.peca{max-width:100%}@media(max-width:400px){.alt .cab h2{font-size:8vw}}@media(max-width:340px){#pas button{font-size:11.5px;letter-spacing:-.02em}}@media(min-width:800px){.gar{align-items:center}}
+@media(max-width:799px){.hero{padding-top:20px}.hero .sub{margin-top:12px}.vsl{margin-top:18px}.vsl button{place-content:start center;padding:65% 0 0;gap:22px;background:radial-gradient(46% 24% at 50% 46%,#000000a6,transparent),linear-gradient(transparent 60%,#00000080)}.vsl button span{background:#0b0a09cc;border-radius:99px;padding:7px 15px;font-size:15px}}
+@media(min-width:800px){.o-an{perspective:900px;display:grid;place-items:center;background:radial-gradient(80% 80% at 50% 40%,#5fdccb,#127366)}.o-an video{width:auto;height:92cqh;aspect-ratio:1;border-radius:16px;transform:rotateY(-10deg) rotateX(5deg);box-shadow:0 24px 46px #04302a99,0 0 0 3px #ffffff40}}
 </style>
+</head>
+<body>
 <script>
 if(/(^|\.)gabrielneckel\.com\.br$/.test(location.hostname)){
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','4623660254581328');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Equipe Executor',currency:'BRL'});}
 </script>
-</head>
-<body>
-<header><div class="w"><span>Equipe Executor</span><a class="comprar" href="#preco">Contratar por R$ <span class="valor">67</span></a></div></header>
-
-<section><div class="w topo">
-  <div>
-    <h1>Uma equipe de 12 dentro do seu Claude.</h1>
-    <p class="sub">Você pede pro diretor, do jeito que fala. Ele chama o espião, o roteirista, o editor, quem precisar. Nada sai sem o seu ok.</p>
-    <a class="bt comprar" href="#preco">Quero a minha equipe por R$ <span class="valor">67</span></a>
-    <p class="mini">Pagamento único. 7 dias de garantia. Acesso na hora.</p>
-  </div>
-  <div>
-    <div class="fone"><div class="anda" id="chat">
-      <div class="quem"><svg viewBox="0 0 24 24"><path d="M4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg><span>Diretor<small>da sua equipe</small></span></div>
-      <div class="m eu">Preciso de um anúncio novo pra troca de óleo.</div>
-      <ul class="faz" id="faz"></ul>
-      <div class="m">Roteiro pronto, com 3 começos:<ol><li>Olha a cor do óleo que saiu desse carro.</li><li>Quando foi a sua última troca?</li><li>Esse barulho custa mais caro que o óleo.</li></ol></div>
-      <div class="m eu">O 1. Deixa mais curto.</div>
-      <div class="m">Refiz. Se você aprovar, passo pro editor.</div>
-    </div></div>
-    <p class="ex">Exemplo de uma oficina, com dados inventados.</p>
-  </div>
+<div class="prog" id="prog"></div>
+<header><a href="#topo" class="logo"><i></i>EQUIPE <b>EXECUTOR</b></a><a class="hb" href="#oferta">Ver a oferta</a></header>
+<main>
+<section id="topo" class="hero"><div class="w c">
+  <h1>Você fala o que precisa.<br><em>12 especialistas</em> entregam pronto.</h1>
+  <p class="sub">Vídeo, carrossel, anúncio, página e resposta pra cliente. Tudo dentro do Claude, uma IA como o ChatGPT.</p>
+  <div class="vsl" id="vsl"><video src="vsl.mp4" poster="vsl.webp" playsinline preload="none" width="608" height="1080"></video><button type="button" id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg><span id="dur">45 segundos, com som</span></button></div>
+  <a class="bt" href="#oferta">Quero a minha equipe</a>
+  <p class="mini">Precisa de computador e do Claude Pro, <span class="nb">US$ 20</span> por mês à parte.</p>
 </div></section>
 
-<section class="claro"><div class="w">
-  <h2>O trabalho que fica pra depois, feito hoje.</h2>
-  <p class="sub">Três coisas que todo dono de negócio empurra com a barriga.</p>
-  <div class="tr">
-    <article><div><h3>Saber em qual anúncio pôr dinheiro</h3><p>Você entrega o relatório. O gestor de tráfego mede cada anúncio por cliente que chamou, não por curtida, e diz qual pausar.</p></div>
-      <div class="painel"><div><span><b>Óleo velho</b><small>17 clientes, R$ 11,76 cada</small></span><span class="st up">Pôr mais</span></div><div><span><b>Dica do pneu</b><small>1 cliente, gastou pouco ainda</small></span><span class="st">Esperar</span></div><div><span><b>Promoção 10%</b><small>2 clientes, R$ 48,05 cada</small></span><span class="st no">Pausar</span></div></div></article>
-    <article><div><h3>Chamar de volta quem sumiu</h3><p>Você entrega a lista de vendas. O comercial vê de quanto em quanto tempo cada um volta, mostra quem passou da hora e escreve a mensagem.</p></div>
-      <div class="painel"><div><span><b>Voltava a cada 6 meses</b><small>Está há 11 meses sem aparecer</small></span><span class="st no">Sumiu</span></div><div><span><small>Mensagem pronta</small>Oi, Marta! Já faz quase um ano da última troca de óleo. Quer que eu veja um horário essa semana?</span></div></div></article>
-    <article><div><h3>Responder o "tá caro"</h3><p>Você cola a mensagem do cliente. O atendente devolve três respostas no seu jeito de falar, e nenhuma baixa o preço de cara.</p></div>
-      <div class="painel"><div><span><small>Cliente</small>Achei caro, no outro é R$ 40 a menos.</span></div><div><span><small>Resposta que avança a venda</small>Entendo! Aqui já vai o filtro e a revisão dos freios. Quer que eu separe um horário pra você?</span></div></div></article>
+<section class="alt"><div class="w">
+  <div class="cab"><span class="et">O mesmo pedido</span><h2>A IA você já conhece.<br><em>A equipe conhece você.</em></h2><p class="sub">Fizemos o mesmo pedido duas vezes: pra IA sozinha e pra equipe.</p></div>
+  <div class="duo">
+    <div><div class="chave" role="group" aria-label="Comparar"><button type="button" aria-pressed="true">IA sozinha</button><button type="button" aria-pressed="false">Com a equipe</button></div>
+      <h3 id="cT"></h3><p id="cP"></p>
+      <ul class="ck"><li>Cada um já chega com o passo a passo da função dele.</li><li>Os 12 leem o que você vende antes de começar.</li><li>Se você sabe colar uma mensagem, consegue pedir a instalação.</li></ul></div>
+    <div class="jan"><div class="bar"><i></i><i></i><i></i><span id="cN"></span></div><div class="msgs"><p class="eu2">Me dá um vídeo pra eu gravar hoje e vender vestido.</p><div id="cR"></div></div></div>
   </div>
-  <p class="ex" style="color:#6b655a;margin-top:30px">Exemplos com dados inventados.</p>
+  <div class="pl"><b>9 de 9</b><p>Depois demos pras duas as mesmas informações do negócio e escondemos quem fez o quê. O avaliador, outra IA, deu nota maior pra equipe nos 9 pedidos.</p></div>
+  <p class="nota">Trechos de um teste de 23/12/2026 com uma loja inventada. A IA sozinha recebeu só o pedido. A equipe já tinha as respostas da loja guardadas. O 9 de 9 é da última rodada, em 23/12, com a versão atual e 2 negócios inventados. Em texto curto a diferença é pequena.</p>
+</div></section>
+
+<section id="diretor"><div class="w">
+  <div class="cab"><span class="et">O Diretor</span><h2>Um contato só: <em>o Diretor.</em></h2><p class="sub">Conta o que quer, do seu jeito. Ele chama quem precisa e te mostra pronto pra você aprovar.</p></div>
+  <div class="duo dir" id="dir">
+    <div><button type="button" class="liga" id="liga" aria-pressed="false" aria-label="Ligar a equipe"><span class="peca"><img class="l0" src="p-chave0.webp" alt=""><img class="l1" src="p-chave1.webp" alt=""><canvas data-p="chave" aria-hidden="true"></canvas></span></button><p class="lg" id="lg">Toca pra ligar a equipe</p><div class="luzes" id="luzes" aria-hidden="true"></div>
+      <div class="pas" id="pas"></div><h3 id="dT"></h3><p id="dP"></p></div>
+    <div class="jan esc2"><div class="bar"><i></i><i></i><i></i><span>Diretor</span><u id="st">desligada</u></div><div class="msgs" id="dM"></div></div>
+  </div>
+  <p class="nota">Conversa de exemplo, pra mostrar o caminho.</p>
+</div></section>
+
+<section id="time"><div class="w">
+  <div class="cab"><span class="et">Os 12</span><h2>Chega de fazer <em>o trabalho de 12.</em></h2><p class="sub">Toca em quem você precisa hoje e vê o que ele entrega.</p></div>
+  <div class="tm"><div class="gr" id="tabs"></div>
+  <div class="q" id="q"><div class="palco"><div class="pede"><div class="ator"><img id="ator" src="editor.webp" width="480" height="395" alt=""></div><p><small>Você pede</small><span id="ped"></span></p></div><div class="obra" id="obra"></div></div><div class="fez" aria-live="polite"><b id="nome"></b><p id="poupa"></p></div></div></div>
+  <p class="nota">Tudo que aparece aqui saiu da equipe em testes de 23 e 24/12/2026. O banho e tosa, a contabilidade e os clientes são inventados pra mostrar o trabalho.</p>
+</div></section>
+
+<section class="alt" id="fluxo"><div class="w">
+  <div class="cab"><span class="et">O trabalho</span><h2>Um pedido só.<br><em>Um passa pro outro.</em></h2><p class="sub">Você escreve “preciso de um anúncio novo”. Olha o caminho:</p></div>
+  <ol class="fl" id="fl">
+    <li><img src="espiao.webp" width="480" height="395" alt="" loading="lazy"><b>Espião</b><span>Vê o que os concorrentes estão mostrando.</span></li>
+    <li><img src="roteirista.webp" width="480" height="395" alt="" loading="lazy"><b>Roteirista</b><span>Escreve o vídeo com 3 começos pra você escolher.</span></li>
+    <li><img src="trafego.webp" width="480" height="395" alt="" loading="lazy"><b>Tráfego</b><span>Prepara o texto e a campanha de teste.</span></li>
+    <li class="vc"><strong>Pode</strong><b>Você</b><span>Confere tudo. Só vai pro ar se você quiser.</span></li>
+  </ol>
+</div></section>
+
+<div class="fita" aria-hidden="true"><div><span>Não precisa saber programar</span><span>Uma pergunta por vez</span><span>Nada sai sem o seu ok</span><span>Fala do seu jeito</span><span>Pagou uma vez, usa sempre</span><span>Não precisa saber programar</span><span>Uma pergunta por vez</span><span>Nada sai sem o seu ok</span><span>Fala do seu jeito</span><span>Pagou uma vez, usa sempre</span></div></div>
+
+<section class="alt"><div class="w">
+  <div class="cab"><span class="peca" style="--w:220px;--r:1"><img src="p-cartucho.webp" alt="" loading="lazy"><canvas data-p="cartucho" aria-hidden="true"></canvas></span><span class="et">O cérebro do negócio</span><h2>Explicou uma vez.<br><em>Os 12 já sabem.</em></h2><p class="sub">O que você vende, quanto custa, quem compra, o seu jeito de falar e o que nunca pode ser prometido. Fica num arquivo no seu computador, e a equipe lê antes de trabalhar.</p></div>
+  <div class="tr"><div class="cd"><small>1</small><h3>Você conta</h3><p>São 8 perguntas, uma de cada vez. “Não sei” também vale: o Diretor sugere.</p></div><div class="cd"><small>2</small><h3>Você corrige</h3><p>Mudou o preço ou não gostou de uma palavra? Pede pra anotar. Vale pros 12.</p></div><div class="cd"><small>3</small><h3>Ela segue</h3><p>O próximo post, a próxima página e a próxima resposta já partem do que você ensinou.</p></div></div>
+</div></section>
+
+<section><div class="w duo">
+  <div><span class="et">A conta</span><h2>Quanto custa <em>de verdade.</em></h2><p class="sub">A equipe você paga uma vez. O que continua por mês é só a assinatura da IA, paga direto pra dona do Claude.</p><a class="bt" href="#oferta">Quero a minha equipe</a></div>
+  <div class="cta"><p><span>Equipe Executor</span><b>R$ <span class="valor">67</span></b></p><p><span>Mensalidade da equipe</span><b>R$ 0</b></p><p><span>Claude Pro, por mês</span><b>US$ 20</b></p><small>O Claude Pro tem limite de uso e o cartão pode cobrar impostos. Sem ele, dá pra usar só a versão de texto.</small></div>
+</div></section>
+
+<section class="sp"><div class="w">
+  <div class="cab"><span class="et">Pra começar</span><h2>São três passos: <em>compra, cola e pede.</em></h2></div>
+  <div class="tr"><div class="cd"><small>1</small><h3>Compra</h3><p>Pode ser pelo celular. O link de acesso chega no seu e-mail.</p></div><div class="cd"><small>2</small><h3>Cola</h3><p>No computador, você cola um pedido pronto no Claude e ele instala a equipe. Os programas de vídeo ficam pra quando você pedir o primeiro vídeo.</p></div><div class="cd"><small>3</small><h3>Pede</h3><p>Responde às 8 perguntas e faz o primeiro pedido, como quem manda mensagem.</p></div></div>
+  <p class="nota">Testamos no Mac. No Windows ainda não: se não instalar, você tem 7 dias pra pedir o dinheiro de volta.</p>
+</div></section>
+
+<section class="alt"><div class="w">
+  <div class="cab"><span class="et">O que trava</span><h2>Você não precisa de mais uma ferramenta.<br><em>Precisa de mãos.</em></h2></div>
+  <div class="tr cmp"><div class="cd"><h3>Fazendo tudo sozinho</h3><ul class="xx"><li>O post fica pra depois do expediente.</li><li>O vídeo gravado morre no celular.</li><li>O cliente fala “tá caro” e você trava.</li></ul></div><div class="cd"><h3>Com a IA sozinha</h3><ul class="xx"><li>Ela não conhece o seu negócio até você explicar.</li><li>Muito texto volta com cara de robô.</li><li>Você ainda monta o vídeo, a arte e a página.</li></ul></div><div class="cd pt"><h3>Com a equipe</h3><ul class="ck"><li>Você explica uma vez.</li><li>Recebe o vídeo, as imagens, a página.</li><li>Confere, ajusta e usa.</li></ul></div></div>
 </div></section>
 
 <section><div class="w">
-  <h2>Conheça quem vai trabalhar pra você.</h2>
-  <p class="sub">Cada um sabe fazer uma coisa e lê o mesmo arquivo sobre o seu negócio antes de começar.</p>
-  <div class="chefe"><h3>O diretor</h3><p>É com ele que você fala. Na instalação, ele te faz 8 perguntas: o que você vende, pra quem, o seu jeito de falar e o que nunca prometer. Depois distribui o trabalho e te mostra tudo antes de sair.</p></div>
-  <div class="cr" id="cr"></div>
+  <div class="cab"><span class="et">Pra quem é</span><h2>Se você vende, <em>tem trabalho pra ela.</em></h2></div>
+  <div class="tr"><div class="cd rb"><img src="social.webp" width="480" height="395" alt="" loading="lazy"><h3>Vende pelo Instagram</h3><p>Precisa de post, vídeo e resposta no direct quase todo dia.</p></div><div class="cd rb"><img src="atendente.webp" width="480" height="395" alt="" loading="lazy"><h3>Presta serviço</h3><p>Atende o dia inteiro e divulga quando sobra tempo, ou seja, nunca.</p></div><div class="cd rb"><img src="estrategista.webp" width="480" height="395" alt="" loading="lazy"><h3>Quer começar</h3><p>Tem a ideia e ainda não tem oferta, página nem primeiro post.</p></div></div>
+  <div class="nm"><p><b>12</b>especialistas e 1 Diretor</p><p><b>50</b>pedidos prontos de bônus</p><p><b>1</b>pagamento só</p><p><b>7</b>dias de garantia</p></div>
 </div></section>
 
-<section class="claro"><div class="w eu2">
-  <img src="gabriel.jpg" alt="Gabriel Neckel" width="1080" height="1919" loading="lazy">
-  <div><h2>Eu uso isso todo dia.</h2>
-  <p>Sou o Gabriel Neckel, empresário. Não sou programador: tudo que eu construo é conversando com a IA. Essa equipe nasceu do que eu uso pra tocar o meu trabalho.</p>
-  <ul><li>Meus sistemas rodam numa empresa com mais de 350 colaboradores.</li><li>Uma conferência que levava 5 horas passou a levar 30 minutos, com menos erro.</li><li>Meus vídeos do Instagram são feitos com IA.</li></ul></div>
+<section id="oferta"><div class="w">
+  <div class="cab"><span class="et" id="chamada">Preço de Natal até 31/12</span><h2>A equipe inteira.<br><em>Um pagamento só.</em></h2><p class="sub">Aquele post que você ia fazer, a página que ficou pra depois, o vídeo parado no celular. É isso que sai do lugar.</p></div>
+  <div class="cx"><span class="peca" style="--w:230px;--r:1"><img src="p-presente.webp" alt="" loading="lazy"><canvas data-p="presente" aria-hidden="true"></canvas></span><h3>O que você recebe</h3>
+    <ul class="ck"><li><b>O Diretor e os 12 especialistas.</b> Do Espião ao Programador.</li><li><b>O cérebro do negócio.</b> 8 perguntas, e a equipe trabalha em cima delas.</li><li><b>Instalação com um copia e cola.</b> Em português, com o plano B do lado.</li><li><b>4 ferramentas a mais.</b> Lembrar onde parou, gastar menos do limite do Claude, criar um especialista seu e checar o que você baixou.</li><li><b>Versão só de texto.</b> Pra Claude grátis, ChatGPT e Gemini.</li><li><b class="bo">Bônus</b> <b>50 pedidos prontos.</b> Copia, troca os colchetes e manda.</li><li><b class="bo">Bônus</b> <b>Guia dos 12.</b> O que pedir e o que falar quando não vier bom.</li><li><b class="bo">Bônus</b> <b>Ajuda no direct.</b> Travou, me chama.</li></ul>
+    <div class="val"><i>R$</i><span class="valor">67</span><small>à vista</small></div>
+    <p class="mini" id="parc">No Pix ou no cartão, em até 12x de <span class="nb">R$ 6,93</span> com juros. No boleto o acesso demora mais.</p>
+    <p class="mini" id="aviso">Em 1º de janeiro passa a custar <span class="nb">R$ 97</span>.</p>
+    <a class="bt comprar" href="#oferta">Quero a minha equipe</a>
+    <div class="antes"><b>Confere antes:</b> precisa de computador e do Claude Pro (<span class="nb">US$ 20</span> por mês mais impostos, com limite de uso). Testada no Mac. Windows ainda não testado. A versão só de texto não faz vídeo e não foi testada no ChatGPT e no Gemini.</div>
+    <p class="mini"><b>Depois do clique:</b> abre a Kiwify, no nome de Gabriel Neckel Machado. Ela pede nome, e-mail, CPF e telefone.</p>
+  </div>
 </div></section>
 
-<section id="preco"><div class="w pr">
-  <div><h2 id="chamada">Preço de Natal até 31 de dezembro.</h2>
-  <p class="sub" id="aviso">Em 1º de janeiro a equipe passa a custar R$ 97.</p>
-  <ul class="tem"><li><b>O diretor e os 12 especialistas</b></li><li><b>Instalação com um copia e cola</b>, em português</li><li><b>4 ferramentas a mais</b>: memória do projeto, economia de limite, conferir e criar skills</li><li><b>Versões pro Claude do navegador, ChatGPT e Gemini</b></li></ul></div>
-  <div class="cx"><div>Pagamento único</div><div class="v"><small>R$</small><span class="valor">67</span></div>
-  <a class="bt comprar" href="#preco">Contratar a minha equipe</a>
-  <p class="mini">Pix ou cartão, pela Kiwify. O acesso chega no seu e-mail.</p>
-  <p class="mini"><b style="color:var(--t)">7 dias de garantia.</b> Não gostou? Pede o reembolso pela Kiwify e recebe tudo de volta.</p></div>
+<section class="alt"><div class="w">
+  <div class="cab"><span class="peca" style="--w:340px;--r:16/11"><img src="p-cartas.webp" alt="" loading="lazy"><canvas data-p="cartas" aria-hidden="true"></canvas></span><span class="et">Bônus 1</span><h2><em>50 pedidos prontos</em> pra você nunca travar.</h2><p class="sub">Não sabe o que pedir? Escolhe um, troca o que está entre colchetes e manda.</p></div>
+  <div class="tr" id="bon"></div>
 </div></section>
 
-<section class="claro"><div class="w" style="max-width:820px">
-  <h2>Antes de contratar</h2>
-  <details><summary>Preciso pagar o Claude?</summary><p>Pra ter a equipe completa, com instalação automática e vídeo pronto, sim. O plano Pro já serve e é pago direto pra Anthropic. Sem ele, os textos, roteiros, ofertas e páginas funcionam no Claude do navegador, no ChatGPT e no Gemini.</p></details>
-  <details><summary>Ela trabalha sozinha?</summary><p>Não. Ela trabalha quando você pede, com o computador ligado. Publicar, mandar mensagem e gastar dinheiro é sempre decisão sua.</p></details>
-  <details><summary>Nunca mexi com isso. Vou conseguir?</summary><p>Você copia um pedido, cola no Claude e responde às perguntas. Ele explica cada passo em português simples. Se travar, me chama no direct: @gabriel_neckell.</p></details>
-  <details><summary>Serve pro meu negócio?</summary><p>Serve pra quem vende produto ou serviço e faz o próprio marketing: loja, clínica, oficina, consultório, profissional autônomo. O diretor aprende o seu negócio na instalação.</p></details>
-  <details><summary>Dá pra usar no celular?</summary><p>Instalar, editar vídeo e ler planilha é no computador. Os textos você também pede pelo celular, na versão pro app do Claude.</p></details>
-  <details><summary>Vou vender mais?</summary><p>Isso eu não prometo. A equipe adianta o trabalho e deixa tudo pronto pra você aprovar. O resultado depende do seu produto e do seu atendimento.</p></details>
-  <a class="bt comprar fim" href="#preco">Quero a minha equipe por R$ <span class="valor">67</span></a>
+<section><div class="w">
+  <div class="cab"><span class="et">Mais dois bônus</span><h2>Você não fica <em>perdido no meio.</em></h2></div>
+  <div class="dois"><div class="cd"><span class="peca" style="--w:190px;--r:1"><img src="p-livro.webp" alt="" loading="lazy"><canvas data-p="livro" aria-hidden="true"></canvas></span><h3>Guia dos 12</h3><p>Uma página pra deixar aberta: o que cada um faz, o que pedir e a frase certa quando a entrega não vem do seu jeito.</p></div><div class="cd"><span class="peca" style="--w:190px;--r:1"><img src="p-balao.webp" alt="" loading="lazy"><canvas data-p="balao" aria-hidden="true"></canvas></span><h3>Ajuda no direct</h3><p>Travou na instalação ou num pedido? Me chama no @gabriel_neckell e manda o print.</p></div></div>
+  <div class="gar"><span class="peca" style="--w:250px;--r:1"><img src="p-moeda.webp" alt="" loading="lazy"><canvas data-p="moeda" aria-hidden="true"></canvas></span><div><h3>Testa por 7 dias. O risco é meu.</h3><p>Não instalou ou não gostou? Pede o reembolso pela Kiwify em até 7 dias e recebe de volta o que pagou pela equipe. A assinatura do Claude é separada.</p></div></div>
 </div></section>
+
+<section class="alt"><div class="w duo eu">
+  <img src="gabriel.jpg" alt="Gabriel Neckel" width="760" height="851" loading="lazy">
+  <div><span class="et">Quem montou</span><h2>Eu sou o <em>Gabriel Neckel.</em></h2><p><b>Empresário e especialista em inteligência artificial.</b></p><p>Essa equipe nasceu do meu uso. É com esse jeito de trabalhar que eu crio conteúdo, monto página, preparo anúncio e toco o dia. Eu separei tudo em 12 funções, cada uma com o passo a passo dela.</p><p>Eu não sou programador. Mesmo assim, os sistemas que eu construí conversando com a IA rodam numa empresa com mais de 350 colaboradores.</p><p>Os vídeos do meu Instagram também são feitos com IA. Entra lá e confere: @gabriel_neckell.</p></div>
+</div></section>
+
+<section id="duvidas"><div class="w est">
+  <div class="cab"><span class="et">Perguntas</span><h2>Antes de <em>comprar.</em></h2></div>
+  <details><summary>Preciso entender de IA ou programar?</summary><p>Não. Você escreve como escreve pra um funcionário. O Diretor pergunta o que faltar e chama o especialista.</p></details><details open><summary>Isso não é só um monte de prompt?</summary><p>Prompt você cola e explica tudo de novo na próxima conversa. Aqui cada especialista já vem com o passo a passo da função e lê o que você vende. E ele entrega o arquivo: o vídeo cortado, as imagens do carrossel, a página.</p></details><details><summary>Em qual IA funciona?</summary><p>A equipe completa é no Claude, no computador, com o plano Pro. Pra ChatGPT, Gemini e Claude grátis vai uma versão só de texto, que não faz vídeo. No ChatGPT e no Gemini ela ainda não foi testada.</p></details><details><summary>Funciona no Windows?</summary><p>A instalação foi testada no Mac. No Windows ainda não. Se não instalar, pede o reembolso em até 7 dias.</p></details><details><summary>E no celular?</summary><p>Comprar, sim. A equipe completa trabalha no computador. No celular dá pra usar a versão só de texto, no app do Claude.</p></details><details><summary>Ela posta ou manda mensagem sozinha?</summary><p>Não. Ela trabalha quando você pede, com o computador ligado. Quem posta, envia e gasta com anúncio é você. E ela nunca precisa da sua senha.</p></details><details><summary>Fica com cara de IA?</summary><p>Quanto mais você conta do seu negócio, menos fica. A equipe lê o seu jeito de falar antes de escrever. Não gostou de uma palavra? Fala, e ela anota.</p></details><details><summary>Tem mensalidade?</summary><p>A equipe, não. Você paga uma vez. O Claude Pro é outra assinatura: US$ 20 por mês mais impostos, paga direto pra Anthropic.</p></details><details><summary>Serve pra quem não tem empresa?</summary><p>Serve se você vende alguma coisa, presta serviço ou cria conteúdo. Se você só quer tirar dúvida e resumir texto, o Claude sozinho já resolve.</p></details><details><summary>Vou vender mais?</summary><p>Isso eu não prometo. A equipe adianta o trabalho. O resultado depende do seu produto e do seu atendimento.</p></details><details><summary>E se eu travar?</summary><p>Pede ajuda pro Diretor na própria conversa. Não resolveu? Me chama no direct: @gabriel_neckell.</p></details><details><summary>Como eu recebo?</summary><p>O acesso chega no e-mail que você colocar na Kiwify. No boleto demora mais, por causa da compensação.</p></details>
+</div></section>
+
+<section><div class="w">
+  <div class="cab"><h2>Daqui a um mês, <em>qual dos dois?</em></h2></div>
+  <div class="dois"><div class="cd"><h3>Tudo igual</h3><p>O post atrasado, o vídeo parado no celular e você tentando dar conta de 12 trabalhos.</p></div><div class="cd lj"><h3>A equipe instalada</h3><p>Você pede, confere e usa. E volta a cuidar da parte que é sua: o cliente.</p></div></div>
+</div></section>
+
+<section class="fim"><div class="w c">
+  <img src="equipe.webp" width="1200" height="503" alt="O Diretor e os 12 especialistas da Equipe Executor" loading="lazy">
+  <h2>Qual vai ser o seu <em>primeiro pedido?</em></h2>
+  <a class="bt comprar" href="#oferta">Quero a equipe por <span class="nb">R$ <span class="valor">67</span></span></a>
+  <p class="mini">Pagamento único. 7 dias de garantia.</p>
+</div></section>
+</main>
 
 <footer>Equipe Executor, por Gabriel Neckel (@gabriel_neckell).<br>Pagamento processado pela Kiwify. Este produto não garante resultado financeiro.<br>Claude é marca da Anthropic. Este produto não é afiliado à Anthropic.</footer>
-<div class="fixo" id="fixo"><span><b>R$ <span class="valor">67</span></b>pagamento único</span><a class="comprar" href="#preco">Quero a equipe</a></div>
-
+<div class="fixo" id="fixo"><span><b>R$ <span class="valor">67</span> uma vez</b>7 dias de garantia</span><a href="#oferta">Quero a equipe</a></div>
 <script>
 {
 // Links da Kiwify. NATAL vale até 31/12/2026, 23h59 de Brasília.
-const NATAL="https://pay.kiwify.com.br/gKem5Go",NORMAL="https://pay.kiwify.com.br/RgnpfDq",fim=Date.UTC(2027,0,1,3),promo=Date.now()<fim,link=promo?NATAL:NORMAL;
-const I={espiao:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',estrategista:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/>',roteirista:'<path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/>',redator:'<path d="M4 6h16M4 11h16M4 16h9"/>',editor:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.5 15.8M20 20 8.5 8.2"/>',animador:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',social:'<rect x="7" y="3" width="14" height="14" rx="3"/><path d="M3 8v10a3 3 0 0 0 3 3h10"/>',web:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01"/>',trafego:'<path d="M4 20V11M10 20V4M16 20v-6M21 20H3"/>',atendente:'<path d="M21 12a8 8 0 0 1-8 8H4l2-3.5A8 8 0 1 1 21 12"/>',comercial:'<path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/>',programador:'<path d="m8 7-5 5 5 5M16 7l5 5-5 5"/>'};
-const E=[["espiao","Espião","Estuda os concorrentes e o que funciona no seu nicho"],["estrategista","Estrategista","Monta a oferta: promessa, preço, bônus e garantia"],["roteirista","Roteirista","Escreve o vídeo e o anúncio com 3 começos"],["redator","Redator","Escreve no seu jeito, sem cara de IA"],["editor","Editor de vídeo","Corta, dá zoom, põe legenda e entrega pronto"],["animador","Animador","Faz vídeo sem você precisar aparecer"],["social","Social media","Cria carrossel e o material de quem comenta"],["web","Webdesigner","Faz o site e a página de vendas"],["trafego","Gestor de tráfego","Diz qual anúncio pausar e onde pôr mais"],["atendente","Atendente","Responde cliente, até o do \"tá caro\""],["comercial","Comercial","Mostra quem sumiu e quem chamar hoje"],["programador","Programador","Transforma a sua ideia num sistema"]];
-const ic=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`,$=s=>document.querySelectorAll(s);
-document.getElementById('cr').innerHTML=E.map(e=>`<article>${ic(e[0])}<h3>${e[1]}</h3><p>${e[2]}</p></article>`).join('');
-document.getElementById('faz').innerHTML=[["espiao","Espião","olhou 3 concorrentes"],["estrategista","Estrategista","conferiu a oferta"],["roteirista","Roteirista","escreveu"]].map(e=>`<li>${ic(e[0])}<span><b>${e[1]}</b> ${e[2]}</span><i>feito</i></li>`).join('');
-[...document.getElementById('chat').children].forEach((e,i)=>e.style.setProperty('--i',i));
-if(!promo){$('.valor').forEach(e=>e.textContent='97');document.getElementById('chamada').textContent='Uma equipe inteira, um pagamento só.';document.getElementById('aviso').textContent='Sem mensalidade da equipe. Você só paga o plano do Claude, se ainda não tiver.'}
-$('a.comprar').forEach(a=>{if(link)a.href=link;a.addEventListener('click',()=>{if(window.fbq&&link)fbq('trackCustom','CliqueComprar',{content_name:'Equipe Executor'})})});
-const f=document.getElementById('fixo'),p=document.getElementById('preco');
-addEventListener('scroll',()=>{const r=p.getBoundingClientRect();f.classList.toggle('on',scrollY>700&&(r.top>innerHeight||r.bottom<0))},{passive:true});
+const NATAL="https://pay.kiwify.com.br/gKem5Go",NORMAL="https://pay.kiwify.com.br/RgnpfDq",fim=Date.UTC(2027,0,1,3),promo=Date.now()<fim;
+// leva a origem do anúncio (utm) pro pagamento, pra Kiwify mostrar de onde veio a venda
+const u=new URL(promo?NATAL:NORMAL);new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_\w+|src|sck)$/.test(k))u.searchParams.set(k,v)});const link=u.href;
+const an=(img,n,d,t,c)=>`<div class="an"><img src="${img}" alt=""><span><b>${n}</b>${d}</span><em class="${c}">${t}</em></div>`;
+// botão, arquivo, quem fez, o pedido, a obra (saiu da equipe: ver testes-pagina/), o que sai da mão da pessoa
+// Os 12 exemplos: [botão, personagem, quem fez, o que a pessoa pede, a obra, o que sai da mão dela]
+const E=[
+["Vídeo","editor","Editor de vídeo","Edita esse vídeo que eu gravei hoje pra eu postar no Reels.",`<div class="o-ed"><figure class="an3"><img src="antes.webp" width="480" height="640" alt="O vídeo antes da edição"><figcaption>antes</figcaption></figure><figure class="de3"><video src="reel.mp4" poster="reel.webp" muted loop playsinline autoplay></video><figcaption>depois</figcaption></figure></div>`,"Você não corta, não legenda e nem abre programa de edição."],
+["Carrossel","social","Social media","Faz um carrossel que faça o dono de cachorro querer salvar.",`<div class="o-cr">${[1,2,3,4,5].map(n=>`<img src="pet${n}.webp" style="--n:${n-3}" width="360" height="450" alt="${n==3?'Carrossel de 8 imagens feito pela equipe pra um banho e tosa':''}">`).join('')}</div>`,"Você não escreve, não desenha e nem abre o Canva."],
+["Animação","animador","Animador","Faz um vídeo animado do nosso cachorro na banheira, sem eu aparecer.",`<div class="o-an"><video src="animado.mp4" poster="animado.webp" muted loop playsinline autoplay></video></div>`,"Você anuncia sem gravar e sem mostrar o rosto."],
+["Anúncios","trafego","Gestor de tráfego","Tenho 25 reais por dia pra anúncio. Quero encher terça e quarta.",`<div class="o-tr"><div class="ad"><span><i></i>Pata Limpa<small>Patrocinado</small></span><img src="pet3.webp" width="360" height="450" alt=""><b>Terça e quarta, você escolhe a hora.</b><u>Enviar mensagem</u></div><div class="nu"><p><small>Verba</small><b>R$ 25</b>por dia</p><p><small>Pra encher</small><b>Ter e qua</b>os dias mais vazios</p><p class="ok"><small>A conta</small><b>4 banhos</b>pagam a semana de anúncio</p></div></div>`,"Você não fica adivinhando onde põe o dinheiro. E nada roda sem o seu ok."],
+["Site","web","Webdesigner","Faz uma página pra vender um plano de banho mensal.",`<div class="o-wb"><div class="tela"><div class="nav"><i></i><i></i><i></i><span></span></div><div class="rola"><img src="petsite.webp" width="720" height="2025" alt="Página do plano de banho feita pela equipe"></div></div></div>`,"Você não monta bloco por bloco nem mexe em código."],
+["Roteiro","roteirista","Roteirista","Escreve um Reels de 35 segundos pra dono de cachorro.",`<div class="o-ro"><p>“Seu cachorro treme no banho? <mark>Ele tá te avisando.</mark>”</p><ol><li><b>0 a 3 s</b>Você com ele no colo, tremendo de leve</li><li><b>3 a 19 s</b>Os 3 sinais, um close em cada</li><li><b>30 a 35 s</b>“Manda pra quem tem um assim.”</li></ol></div>`,"Você só grava. O que falar e o que mostrar já vem pronto."],
+["Resposta","atendente","Atendente","O cliente quer saber se vai ser preso por imposto. E agora?",`<div class="o-zp"><p>to com 3 das atrasado e recebi uma carta, vou ser preso? quanto vc cobra pra resolver?</p><p class="r">Respira. Preso por DAS atrasado, não. Isso tem conserto.</p><p class="r">Me manda a foto da carta que eu olho hoje e te falo o que ela diz e o que dá pra fazer.</p><small>Vem com 3 jeitos de responder</small></div>`,"Você não trava quando o cliente chega nervoso."],
+["Oferta","estrategista","Estrategista","Quero parar de depender de banho avulso. Monta um plano mensal.",`<div class="o-of"><div class="card"><span>Clube<b>Pata Limpa</b></span><i></i><p>2 banhos por mês, sempre no mesmo horário</p><div><b>R$ 135</b><small>por mês<br><s>R$ 150</s> avulso</small></div></div></div>`,"Você não inventa promoção na pressa. Vem com o preço, a conta e a fala do balcão."],
+["Texto","redator","Redator","Escreve um e-mail pra quem pediu orçamento e sumiu.",`<div class="o-em"><header><span>Assunto</span>Você sumiu, e tá tudo bem</header><p>Oi, [nome].</p><p>Você me pediu um orçamento de contabilidade MEI e depois ficou quieto. Acontece, <mark>a vida de MEI não para pra ler proposta.</mark></p><p>Foi preço, tempo ou só esqueceu?</p><p>Responde com uma palavra que já me ajuda.</p></div>`,"Você não manda mais texto com cara de robô."],
+["Clientes","comercial","Comercial","Olha a minha lista e fala quem eu chamo hoje.",`<div class="o-cl"><ul><li><i>R</i><b>Rita, da Amora</b><span class="q1">aniversário dia 8</span></li><li><i>M</i><b>Marina, do Thor</b><span class="q2">sumiu faz 49 dias</span></li><li><i>P</i><b>Paula, da Mel</b><span class="q3">tá na hora</span></li></ul><p>Oi, Rita! O aniversário da Amora é dia 8, né? Quer que eu guarde uma quarta pra ela ficar cheirosa pra festa?</p></div>`,"Você não fica caçando quem chamar no WhatsApp."],
+["Ideias","espiao","Espião","O que funciona pra banho e tosa no Instagram? Me dá 5 ideias.",`<div class="o-id"><small>o começo de 3 das 5 ideias</small><p>“Aqui o Thor não espera na gaiola. Olha o que acontece antes da água.”</p><p>“Você deixou o Thor aqui e foi trabalhar. Isso é o que chega no seu WhatsApp.”</p><p>“O que o Thor pensa: se eu ficar bem quietinho, será que a Bia esquece o soprador?”</p></div>`,"Você não passa o domingo pensando no que postar."],
+["Sistema","programador","Programador","Quero uma agenda que mostre os horários livres da semana.",`<div class="o-wb es"><div class="tela"><div class="nav"><i></i><i></i><i></i><span></span></div><div class="rola"><img src="sistema.webp" width="1000" height="766" alt="Agenda da semana feita pela equipe pro banho e tosa"></div></div></div>`,"Você anota num lugar só e vê tudo de uma vez."]];
+
+const B=[["Vender mais pra quem já te conhece", 8, "Chamar quem sumiu, retomar orçamento parado, pedir indicação."], ["Responder cliente", 8, "“Tá caro”, “vou pensar”, atraso, troca e reclamação."], ["Postar no Instagram", 10, "Ideia da semana, roteiro, carrossel, legenda e Stories."], ["Anúncio e página", 8, "Criar o anúncio, ler o resultado e montar a página."], ["Dinheiro e organização", 8, "Cobrar, organizar o caixa, conferir custo, montar controle."], ["Quando a entrega não vem boa", 8, "As frases que consertam sem começar do zero."]];
+const $=s=>document.querySelectorAll(s),id=s=>document.getElementById(s);
+const troca=(o,h)=>{o.classList.remove('troca');o.innerHTML=h;void o.offsetWidth;o.classList.add('troca')};
+// vídeo do topo: só carrega quando a pessoa toca
+const vs=id('vsl'),vv=vs.querySelector('video');if(!promo){vv.src='vsl-jan.mp4';id('dur').textContent='42 segundos, com som'}id('play').onclick=()=>{vs.classList.add('on');vv.controls=true;vv.play();window.fbq&&fbq('trackCustom','PlayVSL')};vv.onended=()=>{vs.classList.remove('on');vv.controls=false};
+// IA sozinha x equipe: trechos literais do teste (testes-pagina/)
+const C=[["Sozinha, ela te devolve lacuna.","Ela não sabe o que você vende. Então deixa espaço pra você preencher e chuta o resto.","IA sozinha",`<p>“Ele é <mark>[cor]</mark>, <mark>[tecido]</mark>, e cai super bem no corpo.”</p><p>“Custa só R$ <mark>[preço]</mark> e dá pra parcelar. <mark>Tenho poucas peças</mark>…”</p><small>Preço em branco. E “poucas peças” ninguém falou.</small>`],["Com a equipe, já vem com o seu produto.","O Roteirista leu o que a loja vende antes de escrever. Sabe o nome da peça, o tamanho e a dúvida de quem compra.","Roteirista",`<p>“Quer comprar vestido pelo direct sem errar o tamanho? Dá, e é rápido.”</p><p>“Os vestidos Lina e Sol vão do P ao GG. Me manda suas medidas, que eu te digo qual serve.”</p><small>Vieram junto: 3 começos, o que mostrar em cada parte e a legenda.</small>`]];
+const cb=$('.chave button'),comp=i=>{cb.forEach((b,n)=>b.setAttribute('aria-pressed',n===i));id('cT').textContent=C[i][0];id('cP').textContent=C[i][1];id('cN').textContent=C[i][2];troca(id('cR'),C[i][3])};cb.forEach((b,i)=>b.onclick=()=>comp(i));comp(0);
+// o Diretor
+const D=[["Pergunta","Primeiro ele quer te conhecer","Na primeira vez são 8 perguntas curtas. Depois ele só pergunta o que faltar.",`<p>O que você vende e quanto custa?</p><p class="eu2">Vestido de verão. Tem de R$ 149 e de R$ 129.</p><p>Quem compra? Me descreve uma cliente de verdade.</p>`],["Divide","Ele chama quem precisa","Você não precisa saber quem faz o quê. Pede normal e ele escolhe o especialista.",`<p class="eu2">Quero divulgar os vestidos essa semana.</p><p class="ls"><span>Espião <i>ideias</i></span><span>Roteirista <i>vídeo</i></span><span>Social media <i>carrossel</i></span></p>`],["Faz","A equipe trabalha no seu computador","Trabalho grande leva uns minutos. O que sai fica numa pasta sua.",`<p class="ls"><span>Roteiro do vídeo <i>pronto</i></span><span>Carrossel <i>pronto</i></span><span>Legenda <i>fazendo</i></span></p><p>Falta a legenda. Já te mostro tudo.</p>`],["Seu ok","Você decide o que vai pro ar","A equipe não entra no seu Instagram. Postar, responder e gastar com anúncio é com você.",`<p>Ficou pronto. Quer mudar alguma coisa?</p><p class="eu2">Troca “poá” por “bolinha” e pode fechar.</p><p>Trocado. Anoto pra equipe falar sempre assim?</p>`]];
+id('pas').innerHTML=D.map((d,i)=>`<button type="button" aria-pressed="false">${i+1}. ${d[0]}</button>`).join('');const pb=$('#pas button');
+const dp=i=>{pb.forEach((b,n)=>b.setAttribute('aria-pressed',n===i));id('dT').textContent=D[i][1];id('dP').textContent=D[i][2];troca(id('dM'),D[i][3])};
+id('luzes').innerHTML=E.map((e,i)=>`<i style="--n:${i};background-image:url(${e[1]}.webp)"></i>`).join('');let c3=null;const acende=l=>{id('dir').classList.toggle('on',l);c3&&c3.liga(l)};
+const lig=i=>{acende(true);id('liga').setAttribute('aria-pressed',true);id('lg').textContent='Equipe ligada. Toca nos passos.';id('st').textContent='ligada';dp(i)};
+id('liga').onclick=()=>{if(id('liga').getAttribute('aria-pressed')==='true'){id('liga').setAttribute('aria-pressed',false);id('lg').textContent='Toca pra ligar a equipe';id('st').textContent='desligada';acende(false)}else lig(0)};pb.forEach((b,i)=>b.onclick=()=>lig(i));dp(0);
+// os 12
+id('tabs').innerHTML=E.map(e=>`<button type="button" aria-pressed="false"><i style="background-image:url(${e[1]}.webp)"></i>${e[2].replace(' de vídeo','').replace('Gestor de tráfego','Tráfego')}</button>`).join('');
+const q=id('q'),bs=$('#tabs button');let k=0,anda=0;
+function mostra(i,mexe=true){k=i;const e=E[i],o=id('obra');id('ped').textContent=e[3];id('ator').src=e[1]+'.webp';o.className='obra '+(e[6]||'');o.innerHTML=e[4];const v=o.querySelector('video');if(v){v.muted=true;v.play&&v.play().catch(()=>{})}id('nome').innerHTML=e[2]+' entregou<i>'+(i+1)+' de 12</i>';id('poupa').textContent=e[5];bs.forEach((b,n)=>b.setAttribute('aria-pressed',n===i));if(mexe){q.classList.remove('entra');void q.offsetWidth;q.classList.add('entra')}}
+mostra(0,false);bs.forEach((b,i)=>b.addEventListener('click',()=>{clearInterval(anda);anda=-1;mostra(i);if(innerWidth<800){const r=q.getBoundingClientRect();if(r.bottom>innerHeight)scrollBy({top:Math.min(r.bottom-innerHeight+70,r.top-66),behavior:'smooth'})}}));
+const adianta=new IntersectionObserver(x=>{if(!x[0].isIntersecting)return;adianta.disconnect();new Set(E.map(e=>e[4]+` "${e[1]}.webp"`).join().match(/[\w-]+\.webp/g)).forEach(u=>{new Image().src=u})},{rootMargin:'500px'});adianta.observe(q);
+const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calmo){new IntersectionObserver(x=>{if(anda===-1)return;clearInterval(anda);if(x[0].isIntersecting)anda=setInterval(()=>mostra((k+1)%12),4500)},{threshold:.35}).observe(q);
+let f=0,ft;const fl=$('#fl li');new IntersectionObserver(x=>{clearInterval(ft);if(x[0].isIntersecting)ft=setInterval(()=>{fl.forEach((l,n)=>l.classList.toggle('on',n===f%4));f++},1300)},{threshold:.2}).observe(id('fl'))}
+id('bon').innerHTML=B.map(b=>`<div class="cd"><small>${b[1]} pedidos</small><h3>${b[0]}</h3><p>${b[2]}</p></div>`).join('');
+if(!promo){$('.valor').forEach(e=>e.textContent='97');id('chamada').textContent='A oferta';id('aviso').remove();id('parc').textContent='No Pix, no boleto ou no cartão, com parcelamento e juros da Kiwify.'}
+$('a.comprar').forEach(a=>{a.href=link;a.addEventListener('click',()=>{if(window.fbq)fbq('trackCustom','CliqueComprar',{content_name:'Equipe Executor'})})});
+const vis=new Set(),bt=$('a.bt'),barra=()=>{const h=document.documentElement;id('prog').style.transform=`scaleX(${scrollY/(h.scrollHeight-innerHeight)})`;id('fixo').classList.toggle('on',!vis.size&&bt[0].getBoundingClientRect().bottom<0)};
+const ob=new IntersectionObserver(x=>{x.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));barra()});bt.forEach(a=>ob.observe(a));addEventListener('scroll',barra,{passive:true});
+
+// peças 3D: o motor só baixa quando a pessoa chega perto da primeira; sem ele, ficam as fotos
+let motor;const baixa=()=>motor||(motor=['three.min.js','tres.js'].reduce((p,s)=>p.then(()=>new Promise((o,r)=>{const e=document.createElement('script');e.src=s;e.onload=o;e.onerror=r;document.head.append(e)})),Promise.resolve()).then(()=>Promise.all(['600 20px Geist','800 20px Geist'].map(f=>document.fonts.load(f)))).then(()=>PECAS3D()));
+const o3=new IntersectionObserver(x=>x.forEach(e=>{if(!e.isIntersecting)return;o3.unobserve(e.target);baixa().then(m=>{const h=m.poe(e.target);if(e.target.dataset.p==='chave'){c3=h;h.liga(id('liga').getAttribute('aria-pressed')==='true')}}).catch(()=>{})}),{rootMargin:'700px'});$('canvas[data-p]').forEach(c=>o3.observe(c));
 }
 </script>
 </body>
