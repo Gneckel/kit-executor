@@ -1,0 +1,1 @@
+{"name": "Retrateca", "short_name": "Retrateca", "lang": "pt-BR", "start_url": "./", "display": "standalone", "background_color": "#141110", "theme_color": "#141110", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
