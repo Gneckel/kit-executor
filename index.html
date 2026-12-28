@@ -231,7 +231,7 @@ fbq('init','4623660254581328');fbq('track','PageView');fbq('track','ViewContent'
 <dialog class="ver" id="ver" aria-label="Exemplo em tamanho grande"><button type="button">Fechar</button><div></div></dialog>
 
 <footer>Equipe Executor, por Gabriel Neckel (@gabriel_neckell).<br>Pagamento processado pela Kiwify. Este produto não garante resultado financeiro.<br>Claude é marca da Anthropic. Este produto não é afiliado à Anthropic.</footer>
-<div class="fixo" id="fixo"><span><b>R$ <span class="valor">67</span> uma vez</b>7 dias de garantia</span><a href="#oferta">Quero a equipe</a></div>
+<div class="fixo" id="fixo"><span><b>R$ <span class="valor">67</span> uma vez</b>7 dias de garantia</span><a class="comprar" href="#oferta">Quero a equipe</a></div>
 <script>
 {
 // Links da Kiwify. NATAL vale até 31/12/2026, 23h59 de Brasília.
@@ -283,6 +283,8 @@ const adianta=new IntersectionObserver(x=>{if(!x[0].isIntersecting)return;adiant
 new IntersectionObserver(x=>{if(ver.open)return;vista=x[0].isIntersecting;toca();vista?segue():anda!==-1&&clearTimeout(anda)},{threshold:.3}).observe(q);
 if(!promo){$('.valor').forEach(e=>e.textContent='97');id('chamada').textContent='A oferta';id('aviso').remove();id('parc').textContent='No Pix, no boleto ou no cartão, com parcelamento e juros da Kiwify.'}
 $('a.comprar').forEach(a=>{a.href=link;a.addEventListener('click',()=>{if(window.fbq)fbq('trackCustom','CliqueComprar',{content_name:'Equipe Executor'})})});
+// medição: marca uma vez por visita quem chegou na oferta e quem chegou no preço
+[['ViuOferta',id('oferta').querySelector('h2')],['ViuPreco',document.querySelector('#oferta .val')]].forEach(([n,e])=>new IntersectionObserver((x,o)=>{if(!x[0].isIntersecting)return;o.disconnect();window.fbq&&fbq('trackCustom',n,{content_name:'Equipe Executor'})},{threshold:.6}).observe(e));
 const vis=new Set(),bt=$('a.bt'),barra=()=>{const h=document.documentElement;id('prog').style.transform=`scaleX(${scrollY/(h.scrollHeight-innerHeight)})`;id('fixo').classList.toggle('on',!vis.size&&bt[0].getBoundingClientRect().bottom<0)};
 const ob=new IntersectionObserver(x=>{x.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));barra()});bt.forEach(a=>ob.observe(a));addEventListener('scroll',barra,{passive:true});
 
